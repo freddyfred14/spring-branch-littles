@@ -281,5 +281,33 @@
     "image": "/img/events/2026-12-18-sbm-library-hot-cocoa-movie.jpg",
     "imageAlt": "Illustration: Kids in festive pajamas and Santa hats sit on beanbags in a library meeting room, holding mugs of cocoa and watching a movie on a screen",
     "imageCredit": "AI illustration"
+  },
+  {
+    "id": "2026-12-12-cmh-polar-palooza-polar-express",
+    "kind": "event",
+    "title": "Polar Palooza: Polar Express day",
+    "date": "2026-12-12",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null,
+    "placeId": null,
+    "location": "Children's Museum Houston, 1500 Binz St",
+    "ages": [
+      "baby",
+      "toddler",
+      "preschool",
+      "elementary"
+    ],
+    "free": false,
+    "cost": null,
+    "indoor": true,
+    "description": "Polar Express day at the museum's winter festival: hourly train story times, make-and-takes like bell ornaments and train whistles, and a LEGO ramp-racing train. Tickets are required; the page lists no prices or exact times. Polar Palooza itself runs Dec 1 to Jan 4.",
+    "registration": "Admission tickets on the museum's site.",
+    "url": "https://www.cmhouston.org/events/polar-palooza",
+    "status": "confirmed",
+    "featured": false,
+    "area": "houston",
+    "lastVerified": "2026-11-29",
+    "imagePrompt": "Excited kids in pajamas making paper train whistles and bell ornaments at craft tables in a bright children's museum, a toy train and artificial snow in the background."
   }
 ]

@@ -2,6 +2,15 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-11-29 · Sunday run
+
+- **Added:** Polar Palooza Polar Express day at Children's Museum Houston (Dec 12; Surrounding Houston). The page lists no prices or times.
+- **Confirmed today:** Feges Wednesday kids-eat-free (5-8 pm). HCPL Spring Branch Memorial calendar shows nothing new for kids beyond what's listed.
+- **Newsletter:** wrote `drafts/2026-11-30.json`. Story of the week is Camp Logan Playground (Greenside was last week's). The Nov 28 CityCentre event is over and was left out; it can be removed Dec 1.
+- **Not added:** Champions Park Cookies with Santa (Dec 19; 77069, outside the area, no organizer page).
+- **Couldn't do:** HPL, Eventbrite/Partiful searches, SBISD (blocks robots), new news items, link-report fixes. The local calendar is still well below the 8-12 target, and no local event is listed for Dec 8-17.
+- **Photo idea:** Camp Logan Playground construction.
+
 ## 2026-11-27 · Friday weekend check
 
 Friday weekend check: confirmed 1, updated 1, removed 0, added 0.
