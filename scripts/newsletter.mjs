@@ -8,7 +8,7 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT, loadAll, validate, today, addDays } from "../src/lib.mjs";
-import { buildIssue, toMarkdown, toHtml } from "../src/newsletter.mjs";
+import { buildIssue, toMarkdown, toHtml, loadDraft } from "../src/newsletter.mjs";
 
 const args = process.argv.slice(2);
 const data = loadAll();
@@ -52,7 +52,8 @@ if (!send) {
   process.exit(0);
 }
 
-if (itemCount < 3) {
+// A deliberately short issue (one big event, say) sets "allowShort": true in its draft.
+if (itemCount < 3 && !loadDraft(date).allowShort) {
   console.error(`Only ${itemCount} item(s) in this issue. Refusing to send a thin newsletter; add events first.`);
   process.exit(1);
 }

@@ -32,5 +32,6 @@
     "eats",
     "posts",
     "calendar"
-  ]
+  ],
+  "allowShort": true
 }
