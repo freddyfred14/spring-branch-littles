@@ -1,16 +1,11 @@
 {
-  "subject": "A free Frozen night, wreaths and Nutcracker music",
-  "preheader": "Plus: Kids eat free Wednesday at Feges.",
+  "subject": "Tomorrow night: Santa and the tree lighting in Spring Valley Village",
+  "preheader": "Plus a free Frozen movie night in Memorial Park on Friday.",
   "intro": [
-    "The first weekend of December is the big one: Memorial Park's free Neighborhood Nights is Friday, Dec 4 with a Frozen movie at 6 pm, and the Arboretum's wreath workshop is Saturday morning (tickets needed). Earlier in the week the Spring Branch Memorial library has Nutcracker music for toddlers on Tuesday and pinecone gnomes on Wednesday.",
-    "Heads-up: Snow Slime at the library (Dec 7) is now waitlist only. SBISD winter break starts Dec 21, and the Dec 18 Hot Cocoa & a Movie at the library is an easy pre-break treat."
+    "The holidays officially start tomorrow! Spring Valley Village lights its tree on Tuesday, Dec 1 from 6 to 8 pm in City Park, with Santa, hot chocolate, music and activities for the kids. Then on Friday, Dec 4, bring a blanket to Memorial Park for a free Frozen movie night with Santa, Anna and Elsa. Two easy, magical evenings close to home."
   ],
   "picks": [
-    "2026-12-01-sbm-library-nutcracker-sing-move-play",
-    "2026-12-02-sbm-library-pinecone-gnomes",
-    "2026-12-04-memorial-park-neighborhood-nights-holiday",
-    "2026-12-05-arboretum-homemade-holidays",
-    "2026-12-18-sbm-library-hot-cocoa-movie"
+    "2026-12-04-memorial-park-neighborhood-nights-holiday"
   ],
   "restaurants": [
     "feges-bbq-spring-branch",
@@ -20,5 +15,22 @@
   "posts": [
     "houston-cold-nights-baby-sleep-layers",
     "holiday-gift-safety-button-batteries-magnets-water-beads"
+  ],
+  "feature": {
+    "heading": "Tomorrow night: the Holiday Tree Lighting",
+    "title": "Spring Valley Village's 2nd Annual Holiday Tree Lighting",
+    "text": "**Tuesday, Dec 1, 6–8 pm** at Spring Valley Village City Park (1025 Campbell Rd). Santa will be there, plus a DJ, hot chocolate, activities for kids and food trucks, and the night ends with the official lighting of the tree. Dress warm and bring your camera for photos with Santa.",
+    "image": "/img/events/2026-12-01-svv-holiday-tree-lighting-800.jpg",
+    "imageAlt": "City of Spring Valley Village flyer: 2nd Annual Holiday Tree Lighting, December 1, 2026, 6–8 pm, Spring Valley Village City Park",
+    "url": "https://www.springvalleytx.com/467/Holiday-Tree-Lighting",
+    "button": "Event details ↗"
+  },
+  "picksHeading": "Also this week",
+  "hide": [
+    "story",
+    "weekly",
+    "eats",
+    "posts",
+    "calendar"
   ]
 }

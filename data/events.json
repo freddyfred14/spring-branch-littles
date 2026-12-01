@@ -312,5 +312,38 @@
     "image": "/img/events/2026-12-12-cmh-polar-palooza-polar-express.jpg",
     "imageAlt": "Illustration: Excited kids in pajamas making paper train whistles and bell ornaments at craft tables in a bright children's museum, a toy train and artificial snow in the background",
     "imageCredit": "AI illustration"
+  },
+  {
+    "kind": "event",
+    "endDate": null,
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "placeId": null,
+    "location": "Spring Valley Village City Park, 1025 Campbell Rd",
+    "free": true,
+    "cost": null,
+    "indoor": false,
+    "registration": "No tickets listed; food trucks are extra.",
+    "status": "confirmed",
+    "featured": true,
+    "area": "local",
+    "lastVerified": "2026-11-30",
+    "id": "2026-12-01-svv-holiday-tree-lighting",
+    "title": "Holiday Tree Lighting at Spring Valley Village",
+    "date": "2026-12-01",
+    "ages": [
+      "baby",
+      "toddler",
+      "preschool",
+      "elementary"
+    ],
+    "description": "The city's 2nd annual tree lighting in City Park: a visit from Santa, a DJ, hot chocolate, kids' activities and food trucks, then the official lighting of the holiday tree.",
+    "url": "https://www.springvalleytx.com/467/Holiday-Tree-Lighting",
+    "sources": [
+      "https://www.springvalleytx.com/m/NewsFlash/Home/Detail/77"
+    ],
+    "image": "/img/events/2026-12-01-svv-holiday-tree-lighting.jpg",
+    "imageAlt": "City of Spring Valley Village flyer: 2nd Annual Holiday Tree Lighting, December 1, 2026, 6:00–8:00 pm at Spring Valley Village City Park, with Santa, music and a DJ, hot chocolate, activities for kids and the tree lighting",
+    "imageCredit": "City of Spring Valley Village"
   }
 ]

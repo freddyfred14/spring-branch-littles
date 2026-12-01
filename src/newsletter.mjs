@@ -118,7 +118,7 @@ export function buildIssue(data, date, draft = loadDraft(date)) {
   if (custom) {
     sections.push({
       heading: custom.heading || "This week",
-      items: [{ feature: true, title: custom.title || "", when: "", paragraphs: custom.text ? [custom.text] : [], url: custom.url ? abs(custom.url) : null, image: custom.image ? { src: abs(custom.image), alt: custom.imageAlt || "", credit: custom.imageCredit || "" } : null, moreLinks: [],
+      items: [{ feature: true, button: custom.button || null, title: custom.title || "", when: "", paragraphs: custom.text ? [custom.text] : [], url: custom.url ? abs(custom.url) : null, image: custom.image ? { src: abs(custom.image), alt: custom.imageAlt || "", credit: custom.imageCredit || "" } : null, moreLinks: [],
         // Optional tap-to-call list: { "contacts": [{ "icon", "title", "text", "phones": ["605-313-0691"] }], "footerImage", "background" }
         contacts: custom.contacts?.map((c) => ({ ...c, icon: c.icon ? abs(c.icon) : null, phones: c.phones.map((n) => ({ label: n, tel: telOf(n) })) })) || null,
         footerImage: custom.footerImage ? abs(custom.footerImage) : null, background: custom.background || null }],
@@ -138,13 +138,14 @@ export function buildIssue(data, date, draft = loadDraft(date)) {
   const picks = topPicks(data, date, draft);
   if (picks.length) {
     sections.push({
-      heading: `Top picks · ${fmtShort(date)}–${fmtShort(end)}`,
+      heading: draft.picksHeading || `Top picks · ${fmtShort(date)}–${fmtShort(end)}`,
       items: picks.map((e) => item(data, e, `${fmtDateRange(e.date < date ? date : e.date, e.endDate)} · ${fmtTimeRange(e.startTime, e.endTime)}`)),
     });
   }
 
   // Storytimes and other weekly programs: a compact list with no photos, after the picks.
-  // A draft can leave out sections for one week: { "hide": ["story", "weekly"] }.
+  // A draft can leave out sections for one week: { "hide": ["story", "weekly", "eats", "posts", "calendar"] },
+  // and rename the events section with "picksHeading".
   const weekly = (draft.hide || []).includes("weekly") ? [] : weeklyPrograms(data, date);
   if (weekly.length) {
     sections.push({
@@ -157,7 +158,7 @@ export function buildIssue(data, date, draft = loadDraft(date)) {
     });
   }
 
-  const eats = weeklyEats(data, date, draft);
+  const eats = (draft.hide || []).includes("eats") ? [] : weeklyEats(data, date, draft);
   if (eats.length) {
     const deals = activeDeals(data, date);
     sections.push({
@@ -178,7 +179,7 @@ export function buildIssue(data, date, draft = loadDraft(date)) {
     });
   }
 
-  const posts = weeklyPosts(data, date, draft);
+  const posts = (draft.hide || []).includes("posts") ? [] : weeklyPosts(data, date, draft);
   if (posts.length) {
     sections.push({
       heading: "From the blog",
@@ -194,7 +195,7 @@ export function buildIssue(data, date, draft = loadDraft(date)) {
     ...ahead.map((e) => ({ title: e.title, when: `${fmtDateRange(e.date, e.endDate)} · ${fmtTimeRange(e.startTime, e.endTime)}`, where: "", description: e.description, url: `${site}${eventPath(e)}`, deal: true, sort: e.date })),
     ...breaks.map((e) => ({ title: e.title, when: `${fmtDateRange(e.date, e.endDate)} · No school`, where: "", description: e.description, url: e.url, deal: true, sort: e.date })),
   ].sort((x, y) => x.sort.localeCompare(y.sort));
-  if (marks.length) sections.push({ heading: "Mark your calendar", items: marks.map(({ sort, ...m }) => m) });
+  if (marks.length && !(draft.hide || []).includes("calendar")) sections.push({ heading: "Mark your calendar", items: marks.map(({ sort, ...m }) => m) });
 
   const lead = picks.find((e) => e.featured) || picks[0];
   return {
@@ -317,7 +318,7 @@ export function toHtml(issue, config) {
         ${f.title || f.paragraphs.length || f.url ? `<tr><td style="padding:18px 20px 20px">
           ${f.title ? `<h3 style="margin:0 0 8px;font-family:${DISPLAY};font-size:22px;line-height:1.25;font-weight:700;color:${C.ink}">${h(f.title)}</h3>` : ""}
           ${f.paragraphs.map((p) => `<p style="margin:0 0 14px;font-family:${BODY};font-size:15px;line-height:1.55;color:${C.muted}">${rich(p)}</p>`).join("")}
-          ${f.url ? button(f.url, "Read more →", C.green) : ""}
+          ${f.url ? button(f.url, f.button || "Read more →", C.green) : ""}
         </td></tr>` : ""}</table></td></tr>`);
       continue;
     }
