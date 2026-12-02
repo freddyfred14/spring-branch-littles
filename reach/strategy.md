@@ -1,6 +1,6 @@
 # Spring Branch Littles: 90-day growth strategy
 
-Written 2026-10-25; updated 2026-11-24. Change only when our data says so.
+Written 2026-10-25; updated 2026-12-02. Change only when our data says so.
 
 ## Positioning
 
@@ -9,37 +9,35 @@ What we're not: a blog, an ad circular, or a citywide list where half the events
 
 ## Targets
 
-Day 0 = Oct 26, 2026 (first issue). **Reset 2026-11-10** from 250 / 550 / 900 (see the update below). Conversion and ad targets are still guesses.
+Day 0 = Oct 26, 2026 (first issue). **Reset 2026-12-02 to a no-owner baseline** (the Dec 1 rule; see below). Earlier: 250/550/900 (Oct 25), then 140/260/400 (Nov 10). Everything below except open rate is a guess.
 
-| | Day 30 (Nov 24) | Day 60 (Dec 24) | Day 90 (Jan 23) |
-|---|---|---|---|
-| Subscribers | **140** | 260 | 400 |
-| New per week | 12 | 30 | 35 |
-| `/join/` conversion, warm traffic | 30% | 30% | 30% |
-| `/join/` conversion, ads | 15% | 18% | 20% |
-| Open rate | 55%+ | 50%+ | 50%+ |
-| Meta cost per subscriber | under $4 | under $3 | under $3 |
-| Unsubscribes per issue | under 1% | under 1% | under 1% |
+| | Day 60 (Dec 24) | Day 90 (Jan 23) |
+|---|---|---|
+| Subscribers, **base (no owner time)** | **118** | **125** |
+| Subscribers, if she posts once a week from her reply | 150 | 230 |
+| `/join/` conversion, warm traffic | 30% | 30% |
+| Open rate | 55%+ | 50%+ |
+| Unsubscribes per issue | under 1% | under 1% |
+| Meta cost per subscriber (if ads start) | under $4 | under $3 |
 
-**How we get to 400 (the math, Nov 10):** 116 now. One group post a week for 10 weeks at ~20 each: +200. Guides, forwards, Instagram and the `/thanks/` share prompt: +5–8 a week ≈ +50–80. Holiday and winter-break guides give the posts their hook. Ads, Nextdoor, partners and flyers are upside, not in the base.
+**The base math (Dec 2):** 115 now and 0 signups for 21 days, so the honest floor is flat. Zero-owner levers: the `/thanks/` share prompt and a tagged guides line in the newsletter (both need building), Google on 4 guides, the auto-posted Instagram carousels. Together maybe +1–2 a week by January. Owner posts (~20 each, proven in launch week) and ads are upside, not in the base.
 
+**History:** day 8: 114, ~4 in 5 from Facebook links. Day 15: reset to 140/260/400 (no posts for two weeks). Day 30 (Nov 24): 115, missed 140. **Day 37 (Dec 2): 115; weekly signups 11 → 3 → 1 → 0 → 0 → 0.**
 
-**History:** day 8: 114, ~4 in 5 from Facebook links. Day 15: reset to 140/260/400 (no posts for two weeks). **Day 30 (Nov 24): 115, missed 140** (0 signups in 14 days, 1 unsubscribe).
-
-**Update 2026-11-17 (day 22): day 30 will miss (≈116–135 vs 140).** 0 signups in 7 days; weekly signups fell 11 → 3 → 1 → 0 with no posts, so **the baseline without posting is now zero**. Retention is excellent (67.2% opens on Nov 16, 0 unsubscribes in 4 issues): the product works; reach stops when posting stops. Not resetting day 60/90 yet: one 5-minute post a week from Nov 18 still reaches ~260 by Dec 24 if posts bring ~20. **Rule:** if no tagged signup by Dec 1, reset to a no-owner baseline and rank zero-owner-time growth (the `/thanks/` share prompt, guides, the newsletter forward line) above everything. Plans ask for one 5-minute post that links our guides and offer "December" or "pause" as honest opt-outs.
+**Update 2026-12-02 (day 37): the no-owner reset.** The Nov 17 rule said: no tagged signup by Dec 1 → reset to a no-owner baseline and rank zero-owner-time growth first. Nothing tagged, no reply in five weeks, so the rule triggered. Retention is still excellent (six issues, 58–72% opens, one unsubscribe), so the product isn't the problem; reach stopped when posting stopped. **What changes:** plans carry no to-dos, just one optional ready-made post and a one-word reply. Agent Reach puts its effort into guides, the newsletter and requests for site features. **What brings it back:** any reply from the owner, or any tagged owner signup, restores the one-post-a-week plan the same week.
 
 ## Channel bets, ranked
 
 Ranked by expected subscribers per hour of the owner's time, then per dollar. **Assumed** unless marked proven. *Nov 3: Facebook groups moved to #1 (proven); the network to #2 (one-time, unmeasured).*
 
-1. **Local Facebook groups and moms' clubs** (**proven:** ~90 signups from launch-week posts; ~10 min each). Value first (3–4 real events or a guide), say she runs it, follow every group's rules, at most once every 2–3 weeks per group. **One post a week**, same night, each with a numbered tag. Lead with guides: Thanksgiving now, holiday events from Nov 27, winter break in December.
+1. **Local Facebook groups and moms' clubs** (**proven:** ~90 signups from launch-week posts; ~10 min each). Value first (3–4 real events or a guide), say she runs it, follow every group's rules, at most once every 2–3 weeks per group. **One post a week**, same night, each with a numbered tag. Lead with guides: holiday events in December, winter break once it exists, storytimes in January. **Paused from Dec 2 until the owner replies.**
 2. **The owner's network** (assumed 50+ per hour, done once). People who already trust her. The launch texts probably account for most of the ~25 direct signups. Don't repeat the blast; the "forward this" line in every issue carries it on.
 3. **Meta ads** (est. $3–5 per subscriber, almost no owner time after setup). The only channel that scales with money. Leads objective with the Pixel, ZIPs 77024/77055/77080/77043/77079/77041. Start with three concepts and kill the losers after 5–7 days.
 4. **Seasonal SEO guides + Facebook shares** (zero owner time for the guide, ~5 min to share). Thanksgiving break and winter break guides give her something genuinely useful to post in groups, which beats "please subscribe".
 5. **Nextdoor** (est. 5–15 from one neighbor post). One post as herself, then a free business page. Low effort, but Nextdoor frowns on repeats.
 6. **Partners** (slow to start, then they compound). Spring Branch Management District and Memorial Management District both have newsletters and social accounts; libraries and preschools have bulletin boards and parent emails. One or two emails a week, always offering something (we list their events, shout them out, give them a flyer).
 7. **Instagram** (slow organically). Link in bio, the weekly carousel, one 10-second Reel a week, Collab posts with local kids' businesses. Keep it for trust and Collabs; don't expect it to drive the first 250.
-8. **Referral** ("forward this to a friend" in every issue now). Ask Claude for a rewards program at ~300 subscribers.
+8. **Referral** (the "share with a friend" link in every issue brought **0 `forward` signups in 6 issues**, proven; now the top zero-owner bet via the `/thanks/` share prompt). Ask Claude for a rewards program at ~300 subscribers.
 9. **Giveaway with a local business** (try in week 4–5 once we have a partner). Entering means subscribing; follow Instagram's rules.
 10. **Print flyers** with QR codes at the three libraries, indoor play spots and coffee shops. Cheap, slow, good for trust. Week 3+.
 11. **Local media** (The Buzz Memorial edition, Community Impact). Pitch "a Spring Branch mom built a weekly guide for local families" in mid-November with a holiday angle, once there's something to point to.
@@ -49,13 +47,10 @@ Ranked by expected subscribers per hour of the owner's time, then per dollar. **
 
 | When | What's happening | What we do |
 |---|---|---|
-| Oct 26–31 | Halloween week, first issue | Network texts, first 2–3 group posts with the Halloween picks, set up the Pixel, start ads |
-| Nov 18–22 | Last week before the break | One post linking the Thanksgiving and holiday guides (E13, `fb-holiday-1`) |
-| Nov 23–27 | SBISD Thanksgiving break | Daily Stories with picks; Nextdoor post; ask readers to forward |
-| Nov 27–Dec 3 | Holiday kickoff (Santa Nov 28, Nutcracker class Dec 1, Frozen night Dec 4) | Optional second holiday post (`fb-holiday-2`); Santa Story; publish the winter-break guide Dec 1 |
-| Dec 1–12 | **2–3 weeks before winter break**, holiday events | Winter-break guide; "holidays" ad concept; media pitch; giveaway |
-| Dec 21–Jan 4 | SBISD winter break | Indoor/rainy-day guide refresh; lighter posting; ads keep running |
-| Jan 5–23 | Back to school, New Year routines | Referral push; spring-semester classes and storytimes; plan the 30-min-a-week mode |
+| Oct 26–Nov 29 | Launch, Halloween, Thanksgiving break | Done: launch-week posts (~100 signups); November posts never went out |
+| Dec 2–18 | Holiday events, 2–3 weeks before winter break | Holiday guide refreshed; optional post `fb-december-1`; winter-break guide once listings exist |
+| Dec 21–Jan 4 | SBISD winter break | Winter-break and rainy-day guides; newsletter guides line |
+| Jan 5–23 | Back to school, New Year routines | If the owner is back: storytime-guide posts (E12), partner email (E6), press pitch (E11). If not: guides and site features only |
 
 ## Budget
 

@@ -2,6 +2,18 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-02 · Tuesday full run (ran Wed 5:45 am CST) · focus: Dec 1 rule triggered; switch to the no-owner plan
+- Metrics: **115 subscribers** (flat). 7d: **0 new** for the third straight week (`newBySource7d` empty), so no `fb-holiday-1` post on Nov 29. Issue 6 ("Tomorrow night: Santa and the tree lighting in Spring Valley Village", sent **Mon Nov 30, 7:11 pm CST** to 115, a day later than usual): **65.2% opens, 8.7% clicks** (up from 5.2%), 0 unsubs. Visits, conversion and IG still null. 7 upcoming events, 4 guides. Owner logged nothing (no reply in five weeks).
+- **Dec 1 rule triggered:** no tagged signup, no reply. `strategy.md` reset to a **no-owner baseline: 118 by Dec 24, 125 by Jan 23** (was 260/400); upside if she posts weekly: 150/230. Why: 0 signups for 21 days with no posts; the only levers left without her are site features, guides and the newsletter. Calendar and channel notes updated; 1,139 words.
+- Scored: **E13 closed (not run)**. Found the existing newsletter "Share with a friend" link (`forward`) has brought **0 signups in 6 issues**; recorded and called "iterate". Added **E15** (`/thanks/` share prompt, `thanks-share`) and **E16** (newsletter guides line, `newsletter`), both waiting on Claude. E14: 0 Google signups; score Dec 8. All owner-time experiments wait for her reply.
+- Guide: refreshed `holiday-events-santa-kids-spring-branch-memorial-2026`: removed past events (Holiday in the Plaza, Dec 1 Nutcracker), added the Dec 12 Polar Express day at Children's Museum Houston and three weekly storytimes, new intro, tips and description (Dec 2–18). Winter-break guide still blocked: **0 dated events Dec 19–Jan 4**; asked the research agent for 8+ by Dec 9.
+- Blog ideas +3: the last week before winter break (parties, teacher gifts, meltdowns), Christmas morning with a toddler, indoor gross-motor play for cold/rainy days.
+- Targets: no new entries (53, past the 50 goal); nothing to update without owner or partner contact.
+- Playbook v0.7: the no-owner switch, a reply-or-pause rule to agree before launch, forward link proven small (0 in 6 issues), issue-6 subject data supporting lead rotation, weeks 5–6 at zero.
+- Plan + kit: `plans/2026-12-02.md`, `kits/2026-12-02.md`. **No to-dos.** Optional: one post (`fb-december-1`, version A Dec 2–3, B Dec 5–13), a text (`text-december`), a Story (`ig-story-december`). Asked for one word: "back" or "January".
+- Requests: `/thanks/` share prompt (top), newsletter guides line, a more visible forward button, skip stale "Story of the week" (next draft leads with an Oct 24 item), winter-break research, source labels, visits and IG metrics.
+- `npm run check`: passes (20 warnings: 14 "never verified" listings plus 6 deals not verified in 30 days, all for the research agent).
+
 ## 2026-11-27 · Friday pulse · focus: Sunday-night December post (last E13 slot)
 - Metrics: **115 subscribers** (flat). 7d: **0 new** for the third straight week (`newBySource7d` empty). Nov 23 issue finished at **67.8% opens, 7% clicks, 0 unsubs**. Visits, conversion and IG still null. 8 upcoming events, 4 guides. Owner logged nothing (no reply in five weeks).
 - Checked the listings: Holiday in the Plaza still on Sat Nov 28, 12–4 pm, **weather permitting** (the research agent flagged weekend storms; no rain plan). Nothing else local dated Nov 28–29. Snow slime (Dec 7) now shows a waitlist; the holiday guide's registration tip still holds, so no guide change today.
