@@ -2,6 +2,14 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-03 · Thursday run
+
+- **Removed:** SBISD Thanksgiving break and CityCentre Holiday in the Plaza (Nov 28), both over.
+- **Confirmed today (HCPL Spring Branch Memorial calendar):** Hot Cocoa & a Movie (Dec 18), Snow Slime (Dec 7; now marked registration full with waitlist), Baby Bouncer (Dec 16) and Tiny Tykes (Dec 17). Everything else on that branch calendar for Dec is tween/teen/adult, so nothing new was added.
+- **Not added:** Memorial City and CityCentre Santa photos. Searches found only 2025 or undated pages, no 2026 dates. Memorial City and CityCentre event pages list no kids' events.
+- **Couldn't do:** HPL, Eventbrite/Partiful searches, SBISD (blocks robots), deals, restaurants, news, link-report fixes. The local calendar is still well below the 8-12 target; no local event for Dec 8-17 besides library programs. No newsletter (Sundays only).
+- **Also:** removed the two expired events from the Thanksgiving guide's item list so the check passes. The guide is now past; consider retiring it.
+
 ## 2026-11-29 · Sunday run
 
 - **Added:** Polar Palooza Polar Express day at Children's Museum Houston (Dec 12; Surrounding Houston). The page lists no prices or times.
