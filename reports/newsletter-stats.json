@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-02T10:57:24.703Z",
+  "pulledAt": "2026-12-04T07:59:03.030Z",
   "subscribers": 115,
   "unconfirmed": 1,
   "issues": [
@@ -8,11 +8,11 @@
       "subject": "Tomorrow night: Santa and the tree lighting in Spring Valley Village",
       "recipients": 115,
       "delivered": 114,
-      "opens": 74,
+      "opens": 75,
       "clicks": 10,
       "unsubscribes": 0,
       "complaints": 0,
-      "openRate": "64.9%",
+      "openRate": "65.8%",
       "clickRate": "8.8%"
     },
     {
