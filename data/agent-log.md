@@ -2,6 +2,12 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-04 · Friday weekend check
+
+- Friday weekend check: confirmed 3, updated 0, removed 0. Confirmed on organizer pages: Neighborhood Nights (tonight, 5-8 pm, free), Deck the Hall (Dec 5; the city page still lists no start time, though roundups say 4 pm), Arboretum Homemade Holidays (Dec 5, 11 am and 1 pm, same prices).
+- Weather (NWS): Saturday 60% rain with a possible storm, Sunday 80% rain. No rain plan or cancellation posted yet for Deck the Hall or the Arboretum workshop; worth a recheck Saturday morning.
+- Not confirmed: Bunny Hive Houston (page loads but no class times); lastVerified left as is.
+
 ## 2026-12-03 · Thursday run
 
 - **Removed:** SBISD Thanksgiving break and CityCentre Holiday in the Plaza (Nov 28), both over.
