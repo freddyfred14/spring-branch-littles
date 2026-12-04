@@ -2,6 +2,14 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-04 · Friday pulse (ran 3:30 pm CST) · focus: optional Sunday-night post, still zero owner time
+- Metrics: **115 subscribers** (flat). 7d: **0 new** for the fourth straight week (`newBySource7d` empty), so no `fb-december-1`, `text-december` or `ig-story-december` signups. Nov 30 issue holds at **65.2% opens, 8.7% clicks, 0 unsubs**. Visits, conversion and IG still null. 6 upcoming events, 4 guides. Owner logged nothing (no reply in six weeks).
+- Checked the listings: Neighborhood Nights tonight (Dec 4, 5 pm); Sat Dec 5 Arboretum Homemade Holidays (11 am, ages 5+, paid) and the Mayor's Deck the Hall downtown (start time TBA); the Dec 7 snow slime is now **full (waitlist)**, so I took it out of the Dec 2 kit's version B.
+- Plan + kit: `plans/2026-12-04.md`, `kits/2026-12-04.md`. **No to-dos** (no-owner mode). Optional: §1 refreshed post Sun Dec 6, 7–9 pm (`fb-december-1`; Tyke Hike Dec 7/14, Polar Express Dec 12, cocoa movie Dec 18, weekly storytimes), §2 Sat-morning Story (`ig-story-weekend-dec5`), §3 text for tonight or next week (`text-december`). "Back"/"January" ask repeated.
+- Spotted: the next newsletter draft's subject and first pick are Neighborhood Nights, which ends tonight, before Sunday's send. Asked to lead with Dec 18 cocoa night or Tyke Hikes. "Story of the week" still stale (Oct 24).
+- E14: still 0 Google signups; scored Tue Dec 8. E15/E16 still waiting on build. Winter break still has 0 dated events; guide due Dec 9.
+- `npm run check`: passes (20 warnings: 14 "never verified" listings plus 6 deals not verified in 30 days, all for the research agent).
+
 ## 2026-12-02 · Tuesday full run (ran Wed 5:45 am CST) · focus: Dec 1 rule triggered; switch to the no-owner plan
 - Metrics: **115 subscribers** (flat). 7d: **0 new** for the third straight week (`newBySource7d` empty), so no `fb-holiday-1` post on Nov 29. Issue 6 ("Tomorrow night: Santa and the tree lighting in Spring Valley Village", sent **Mon Nov 30, 7:11 pm CST** to 115, a day later than usual): **65.2% opens, 8.7% clicks** (up from 5.2%), 0 unsubs. Visits, conversion and IG still null. 7 upcoming events, 4 guides. Owner logged nothing (no reply in five weeks).
 - **Dec 1 rule triggered:** no tagged signup, no reply. `strategy.md` reset to a **no-owner baseline: 118 by Dec 24, 125 by Jan 23** (was 260/400); upside if she posts weekly: 150/230. Why: 0 signups for 21 days with no posts; the only levers left without her are site features, guides and the newsletter. Calendar and channel notes updated; 1,139 words.

@@ -276,5 +276,26 @@
     "issuesSent": 6,
     "upcomingEvents": 7,
     "guides": 4
+  },
+  {
+    "date": "2026-12-04",
+    "newsletterSubscribers": 115,
+    "newSubscribers7d": 0,
+    "newBySource7d": {},
+    "lastIssue": {
+      "subject": "Tomorrow night: Santa and the tree lighting in Spring Valley Village",
+      "sent": "2026-12-01T01:11:02.843491Z",
+      "recipients": 115,
+      "openRate": 65.2,
+      "clickRate": 8.7,
+      "unsubscribes": 0
+    },
+    "instagramFollowers": null,
+    "visits7d": null,
+    "topPages": null,
+    "topReferrers": null,
+    "issuesSent": 6,
+    "upcomingEvents": 6,
+    "guides": 4
   }
 ]
