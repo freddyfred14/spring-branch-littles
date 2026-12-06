@@ -10,7 +10,7 @@
     "area": "local",
     "expires": null,
     "lastVerified": "2026-10-24",
-    "featured": false,
+    "featured": true,
     "moreLinks": [
       {
         "label": "See the renderings at ABC13",
@@ -23,7 +23,11 @@
     ],
     "image": "/img/news/greenside-rendering.jpg",
     "imageAlt": "Rendering of Greenside's garden: kids playing in and around two wooden A-frame playhouses among flowering trees, while parents sit on long benches nearby.",
-    "imageCredit": "Rendering courtesy of MetroNational & Radom Capital / Michael Hsu Office of Architecture"
+    "imageCredit": "Rendering courtesy of MetroNational & Radom Capital / Michael Hsu Office of Architecture",
+    "story": [
+      "A new family-friendly hangout called Greenside is coming to 1085 Gessner in Memorial City. It's built around a one-acre lawn, with a children's play area in the plans.",
+      "Michelin-recognized Pizzana is among the restaurants opening there this fall."
+    ]
   },
   {
     "id": "2026-10-24-memorial-groves-playground",
@@ -36,10 +40,7 @@
     "area": "local",
     "expires": null,
     "lastVerified": "2026-10-24",
-    "featured": true,
-    "story": [
-      "Memorial Park's new Camp Logan Playground is under construction as part of the 100-acre Memorial Groves project. Kids will climb giant helmets, army crates and an oversized loaf of bread, a nod to the park's WWI history.",
-      "A visitor center, restrooms and trails are coming too. Completion is targeted for late 2027."
-    ]
+    "featured": false,
+    "story": null
   }
 ]

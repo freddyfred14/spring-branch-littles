@@ -2,6 +2,16 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-06 · Sunday run
+
+- **Removed:** Spring Valley Village tree lighting (Dec 1), the Nutcracker class's original Dec 1 date (it was canceled) and Pinecone Gnomes (Dec 2). Dropped the Pinecone Gnomes item from the holiday guide and added the two Memorial City Santa events.
+- **Added:** Nutcracker Sing Move Play, rescheduled to Dec 9 (HCPL page confirmed); Memorial City Sensory Santa (Dec 13) and Photos with Santa (through Dec 24), from memorialcity.com/holidays (no prices listed); Holiday Lights at Memorial Park (through Jan 4, no hours or price listed); Tyke Hikes en espanol (Dec 13).
+- **Confirmed today (HCPL Spring Branch Memorial calendar):** Snow Slime (still registration full), Hot Cocoa & a Movie, Baby Bouncer and Tiny Tykes. The branch's other Dec programs are tween, teen or adult. Skipped S'mores & a Movie (Dec 17, teens/tweens) and the career story time (Jan 28, past the 6-week window).
+- **Newsletter:** wrote `drafts/2026-12-07.json`. Camp Logan was last week's story, so Greenside is the story of the week again (it was featured two weeks ago); I found no fresh local news to replace it. Wait for a better item if one turns up.
+- **Not added:** Westin Memorial City Santa brunch (Dec 13; the mall page conflicts with itself on Dec 13 vs 14, and it's a restaurant reservation page). Champions Park cookies with Santa (Dec 19; 77069, outside the area).
+- **Couldn't do:** HPL/Ring calendar, Eventbrite/Partiful ZIP searches (searches returned nothing in 77024/77055 for Dec 2026), SBISD (blocks robots), deals and restaurant re-verification, news additions (nothing new found), link-report fixes (SBISD winter break link, Baby Bouncer/Tiny Tykes search links, Ring storytime, Union Kitchen and Mia's 403s are robot blocks). Local calendar is still below the 8-12 target for the next 3 weeks.
+- **Photo idea:** Holiday Lights at Memorial Park.
+
 ## 2026-12-04 · Friday weekend check
 
 - Friday weekend check: confirmed 3, updated 0, removed 0. Confirmed on organizer pages: Neighborhood Nights (tonight, 5-8 pm, free), Deck the Hall (Dec 5; the city page still lists no start time, though roundups say 4 pm), Arboretum Homemade Holidays (Dec 5, 11 am and 1 pm, same prices).
