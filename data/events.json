@@ -227,7 +227,10 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-06",
-    "imagePrompt": "Toddlers and preschoolers dancing and waving scarves to classical music in a library meeting room, a music leader smiling and leading, parents clapping along. Bright, joyful movement."
+    "imagePrompt": "Toddlers and preschoolers dancing and waving scarves to classical music in a library meeting room, a music leader smiling and leading, parents clapping along. Bright, joyful movement.",
+    "image": "/img/events/2026-12-09-sbm-library-nutcracker-sing-move-play.jpg",
+    "imageAlt": "Illustration: Toddlers and preschoolers dancing and waving scarves to classical music in a library meeting room, a music leader smiling and leading, parents clapping along",
+    "imageCredit": "AI illustration"
   },
   {
     "kind": "event",
@@ -255,7 +258,10 @@
     "date": "2026-12-13",
     "startTime": "09:00",
     "description": "A quieter Santa visit for kids who do better with less noise and fewer crowds, 9 to 10 am before the mall gets busy. The page lists no price, so check the reservation page. Also offered Dec 6.",
-    "imagePrompt": "A gentle Santa in a calm, softly lit mall setting sits with a small child and a parent, quiet and relaxed, soft holiday decorations, no crowds."
+    "imagePrompt": "A gentle Santa in a calm, softly lit mall setting sits with a small child and a parent, quiet and relaxed, soft holiday decorations, no crowds.",
+    "image": "/img/events/2026-12-13-memorial-city-sensory-santa.jpg",
+    "imageAlt": "Illustration: A gentle Santa in a calm, softly lit mall setting sits with a small child and a parent, quiet and relaxed, soft holiday decorations, no crowds",
+    "imageCredit": "AI illustration"
   },
   {
     "kind": "event",
@@ -283,7 +289,10 @@
     "startTime": null,
     "description": "Santa photos at the mall through Dec 24. Hours run longer as Christmas gets closer (Dec 13-18: Mon-Thu 10 am-8 pm, Fri-Sat 10 am-9 pm, Sun 11 am-7 pm). Reserve a slot online; the page lists no price.",
     "imagePrompt": "A smiling toddler and a preschooler sit next to a friendly Santa in a decorated mall holiday set, a parent behind the camera laughing.",
-    "free": false
+    "free": false,
+    "image": "/img/events/2026-11-06-memorial-city-photos-with-santa.jpg",
+    "imageAlt": "Illustration: A smiling toddler and a preschooler sit next to a friendly Santa in a decorated mall holiday set, a parent behind the camera laughing",
+    "imageCredit": "AI illustration"
   },
   {
     "id": "2026-12-05-memorial-park-holiday-lights",
@@ -311,7 +320,10 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-06",
-    "imagePrompt": "A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder."
+    "imagePrompt": "A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder.",
+    "image": "/img/events/2026-12-05-memorial-park-holiday-lights.jpg",
+    "imageAlt": "Illustration: A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder",
+    "imageCredit": "AI illustration"
   },
   {
     "id": "2026-12-13-arboretum-tyke-hikes-espanol",
@@ -337,6 +349,9 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-06",
-    "imagePrompt": "A naturalist reads a picture book to toddlers and preschoolers sitting with parents on a forest trail, then the group walks with strollers under tall pines on a sunny day."
+    "imagePrompt": "A naturalist reads a picture book to toddlers and preschoolers sitting with parents on a forest trail, then the group walks with strollers under tall pines on a sunny day.",
+    "image": "/img/events/2026-12-13-arboretum-tyke-hikes-espanol.jpg",
+    "imageAlt": "Illustration: A naturalist reads a picture book to toddlers and preschoolers sitting with parents on a forest trail, then the group walks with strollers under tall pines on a sunny day",
+    "imageCredit": "AI illustration"
   }
 ]
