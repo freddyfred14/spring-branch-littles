@@ -2846,5 +2846,108 @@
     "image": "/img/blog/indoor-active-play-toddlers-winter-break.jpg",
     "imageAlt": "Illustration: A warm, realistic, candid photo in a cozy Houston living room on a gray, rainy December morning, landscape",
     "imageCredit": "AI illustration"
+  },
+  {
+    "id": "holiday-sugar-hyper-kids-myth",
+    "type": "article",
+    "medical": true,
+    "title": "Sugar doesn't make kids hyper. The holiday party does.",
+    "date": "2026-12-08",
+    "summary": "Blinded studies keep finding that sugar doesn't change kids' behavior. Here's what's really behind the cookie-fueled chaos, and a calm way to handle holiday treats.",
+    "imagePrompt": "A warm, realistic, candid photo at a kitchen counter in a Houston home on a December afternoon, landscape. A Dominican American mom in her mid-twenties with curly hair in a high puff, gold hoops and a red sweatshirt laughs as her 3-year-old son shakes sprinkles over a star-shaped sugar cookie, most landing on the counter. Her 5-year-old daughter with curly pigtails carefully spreads white icing. Cookie cutters and a cooling rack nearby, soft window light, plain cream wall above. No text, signs, logos or brand names.",
+    "body": [
+      "If you're reading this after a holiday party where your preschooler licked frosting off four cupcakes and then ran laps around the host's dining table, I see you. You probably drove home thinking the same thing every parent thinks: *never again with the sugar.*",
+      "Here's the twist. Researchers have been testing that exact idea since the 1980s, and they keep coming up empty. Sugar is still worth keeping small for other reasons. But the wild behavior? That's mostly the party.",
+      "## What the studies actually found",
+      "The best way to test sugar is a blinded study: some kids get real sugar, some get a sugar-free sweetener that tastes the same, and nobody (not the kids, parents or researchers) knows who got what.",
+      "When researchers pooled those studies in a [1995 *JAMA* review of 23 experiments](https://pubmed.ncbi.nlm.nih.gov/7474248/), they concluded that sugar does not affect children's behavior or thinking. They were honest that a small effect, or an effect in a few kids, couldn't be fully ruled out.",
+      "A [1994 study in the *New England Journal of Medicine*](https://pubmed.ncbi.nlm.nih.gov/8277950/) went further. Families of 25 preschoolers (ages 3 to 5) and 23 school-age kids whose parents called them \"sugar sensitive\" followed three different diets, three weeks each, one of them very high in sugar. For the \"sugar-sensitive\" kids, there were no differences on any of 39 behavior and learning measures. The authors' conclusion: even at more sugar than kids usually eat, it didn't change behavior.",
+      "## So why does it look so real?",
+      "This is my favorite study. In a [1994 experiment with 35 boys ages 5 to 7](https://pubmed.ncbi.nlm.nih.gov/7963081/) whose moms described them as sugar sensitive, every single boy got a sugar-free drink. Half the moms were told their son had just had a big dose of sugar.",
+      "Those moms rated their sons as more hyperactive. On video, they also hovered closer and tended to criticize and talk to their sons more. The kids hadn't changed. What the parents expected had.",
+      "That's not a dig at those moms. It's what all of us do. And think about where kids actually eat the most sugar in December:",
+      "- Parties, with noise, lights, cousins and no schedule.",
+      "- Late nights, when they're already running on fumes.",
+      "- Skipped naps and missed dinners, filled in with snacks.",
+      "- A big, exciting buildup to presents and Santa.",
+      "Any one of those would wind up a 4-year-old. Put them together and add a cookie, and the cookie gets the blame.",
+      "## Sugar still matters, just for different reasons",
+      "None of this means a candy-cane free-for-all. The American Heart Association recommends [no added sugar for children under 2, and no more than 25 grams (about 6 teaspoons) a day for older kids](https://pubmed.ncbi.nlm.nih.gov/27550974/), because of effects on weight, heart health and teeth. The current federal Dietary Guidelines go further: as the CDC sums them up, they [recommend no added sugar at all for children younger than 11](https://www.cdc.gov/nutrition/php/data-research/added-sugars.html).",
+      "Real life is not that tidy. On that same page, the CDC reports that kids ages 2 to 19 averaged 17 teaspoons of added sugar a day in 2017 to 2018. If your family is somewhere between \"zero\" and \"17,\" you're in very good company. The goal is everyday habits, not a perfect December.",
+      "## Why banning the cookies can backfire",
+      "Here's the other thing the research says: the harder we restrict a treat, the more kids want it. In [two Penn State experiments with preschoolers](https://pubmed.ncbi.nlm.nih.gov/10357749/), putting a tasty snack off-limits made children more focused on it, and more likely to choose and eat it when they got the chance.",
+      "That's why the kid who's never allowed candy is often the one face-down in the party bowl. A calmer approach works better for most families: treats are a normal food that shows up sometimes, at the table, without a big speech.",
+      "## Things to try this holiday week",
+      "- **Feed them before the party.** A real meal or a filling snack with protein means the dessert table is dessert, not dinner.",
+      "- **Serve the treat with the meal.** Putting a small cookie on the plate with dinner takes away its power. No \"you have to finish your broccoli first.\"",
+      "- **Skip \"good food\" and \"bad food\" talk.** Try \"that's a party food\" or \"we'll have more another day.\"",
+      "- **Protect the nap and bedtime.** If you want to prevent a meltdown, sleep does far more than skipping the frosting.",
+      "- **Plan your exit.** Leave while it's still fun, before the overtired wave hits.",
+      "- **Brush after the sweets.** Sticky candy and all-day sipping are hard on little teeth, so a quick brush before bed helps.",
+      "- **For babies under 2,** let them enjoy the lights and the people, and offer their usual foods instead.",
+      "If you're baking with your kids this month, enjoy it. Let them eat a sprinkle or three. If your child seems truly different after certain foods, or you're worried about their behavior in general, that's a good conversation to have with your pediatrician.",
+      "And the next time your 4-year-old loses it at 8:30 pm after a holiday party, you can let the cookie off the hook. It was probably the noise, the crowd and the missed nap. Get them home, get them to bed, and know tomorrow will be calmer."
+    ],
+    "sources": [
+      {
+        "label": "Wolraich ML, Wilson DB, White JW. The effect of sugar on behavior or cognition in children: a meta-analysis. JAMA, 1995.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7474248/"
+      },
+      {
+        "label": "Wolraich ML, et al. Effects of diets high in sucrose or aspartame on the behavior and cognitive performance of children. New England Journal of Medicine, 1994.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8277950/"
+      },
+      {
+        "label": "Hoover DW, Milich R. Effects of sugar ingestion expectancies on mother-child interactions. Journal of Abnormal Child Psychology, 1994.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7963081/"
+      },
+      {
+        "label": "Vos MB, et al. Added sugars and cardiovascular disease risk in children: a scientific statement from the American Heart Association. Circulation, 2017.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27550974/"
+      },
+      {
+        "label": "CDC. Get the Facts: Added Sugars. 2026.",
+        "url": "https://www.cdc.gov/nutrition/php/data-research/added-sugars.html"
+      },
+      {
+        "label": "Fisher JO, Birch LL. Restricting access to palatable foods affects children's behavioral response, food selection, and intake. American Journal of Clinical Nutrition, 1999.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10357749/"
+      }
+    ],
+    "instagram": {
+      "cover": {
+        "label": "PARENT TALK",
+        "headline": "Sugar isn't the problem.",
+        "highlight": "The party is.",
+        "subhead": "What the research says about holiday treats.",
+        "scene": "A Dominican American mom in her mid-twenties with curly hair in a high puff, gold hoops and a red sweatshirt laughs at a kitchen counter as her 3-year-old son shakes sprinkles over a star-shaped sugar cookie, most landing on the counter. Her 5-year-old daughter with curly pigtails carefully spreads white icing. Soft window light; action low, plain cream wall and cabinets above."
+      },
+      "takeaways": {
+        "title": "Blame the late night,",
+        "highlight": "not the cookie.",
+        "points": [
+          {
+            "heading": "Sugar didn't change behavior.",
+            "text": "A 1995 review of 23 blinded experiments found sugar doesn't affect kids' behavior or thinking."
+          },
+          {
+            "heading": "Expectations do.",
+            "text": "Moms told their sons had sugar rated them more hyperactive. Every boy actually got a sugar-free drink."
+          },
+          {
+            "heading": "Still keep it small.",
+            "text": "The AHA advises no added sugar under 2 and no more than 25 grams a day for older kids."
+          },
+          {
+            "heading": "Banning treats can backfire.",
+            "text": "Feed kids before parties, serve treats with meals and protect the nap and bedtime."
+          }
+        ]
+      },
+      "caption": "Your kid isn't bouncing off the walls because of the cookie. Probably.\n\nIn blinded studies, where nobody knows who got real sugar, researchers keep finding no change in kids' behavior.\n\nIn one experiment, moms who were told their sons had sugar rated them as more hyperactive. Every boy had actually had a sugar-free drink.\n\nThe usual culprits are the noise, the crowds, the late night and the skipped nap. Sugar is still worth keeping small for teeth and health, but banning treats tends to make kids want them more.\n\nWhat's your plan for holiday party treats this year?\n\nFull article at the link in our bio. Follow @springbranchlittles for kid-friendly plans in Spring Branch & Memorial.\n\nGeneral info, not medical advice. Check with your pediatrician.\n\n#holidaytreats #toddlerfood #parentingtips #houstonmoms #houstonparents #springbranch #memorialhouston"
+    },
+    "image": "/img/blog/holiday-sugar-hyper-kids-myth.jpg",
+    "imageAlt": "Illustration: A warm, realistic, candid photo at a kitchen counter in a Houston home on a December afternoon, landscape",
+    "imageCredit": "AI illustration"
   }
 ]
