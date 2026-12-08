@@ -64,7 +64,7 @@ if (!key) {
 }
 const status = process.env.NEWSLETTER_STATUS || "about_to_send";
 const draftId = earlier?.status === "draft" ? earlier.buttondownId : null;
-const res = await fetch(`https://api.buttondown.com/v1/emails${draftId ? `/${draftId}` : ""}`, {
+const post = (fields) => fetch(`https://api.buttondown.com/v1/emails${draftId ? `/${draftId}` : ""}`, {
   method: draftId ? "PATCH" : "POST",
   headers: {
     Authorization: `Token ${key}`,
@@ -72,10 +72,18 @@ const res = await fetch(`https://api.buttondown.com/v1/emails${draftId ? `/${dra
     // Buttondown's API saves everything as a draft unless this header confirms a real send.
     ...(status === "about_to_send" ? { "X-Buttondown-Live-Dangerously": "true" } : {}),
   },
-  // "naked" sends our own designed HTML as the whole email, instead of wrapping it in Buttondown's plain template.
-  body: JSON.stringify({ subject: issue.subject, body: html, template: "naked", description: issue.preheader, status }),
+  body: JSON.stringify({ subject: issue.subject, description: issue.preheader, status, ...fields }),
 });
-const text = await res.text();
+// "naked" sends our own designed HTML as the whole email. Plans without the naked template get the same
+// design inside Buttondown's standard template (the styles are inline, so they carry over), not a failed send.
+let res = await post({ body: html, template: "naked" });
+let text = await res.text();
+if (res.status === 400 && /naked/i.test(text)) {
+  console.log("::warning::This Buttondown plan doesn't include the naked template, so the email goes out in Buttondown's standard template.");
+  const inner = html.match(/<body[^>]*>([\s\S]*)<\/body>/i)?.[1] || html;
+  res = await post({ body: inner });
+  text = await res.text();
+}
 if (!res.ok) {
   console.error(`Buttondown returned ${res.status}: ${text}`);
   process.exit(1);
