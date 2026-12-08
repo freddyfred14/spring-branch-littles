@@ -1,8 +1,20 @@
 {
-  "pulledAt": "2026-12-04T07:59:03.030Z",
+  "pulledAt": "2026-12-08T23:36:47.730Z",
   "subscribers": 115,
-  "unconfirmed": 1,
+  "unconfirmed": 3,
   "issues": [
+    {
+      "date": "2026-12-08",
+      "subject": "Santa photos, holiday lights and Nutcracker music this week",
+      "recipients": 115,
+      "delivered": 115,
+      "opens": 84,
+      "clicks": 9,
+      "unsubscribes": 0,
+      "complaints": 0,
+      "openRate": "73%",
+      "clickRate": "7.8%"
+    },
     {
       "date": "2026-12-01",
       "subject": "Tomorrow night: Santa and the tree lighting in Spring Valley Village",
@@ -50,18 +62,6 @@
       "complaints": 0,
       "openRate": "60.9%",
       "clickRate": "15.7%"
-    },
-    {
-      "date": "2026-11-02",
-      "subject": "Leaf scavenger hunt, Tyke Hikes and a Frozen movie night",
-      "recipients": 113,
-      "delivered": 112,
-      "opens": 76,
-      "clicks": 10,
-      "unsubscribes": 0,
-      "complaints": 0,
-      "openRate": "67.9%",
-      "clickRate": "8.9%"
     }
   ]
 }
