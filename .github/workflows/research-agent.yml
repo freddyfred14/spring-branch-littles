@@ -63,6 +63,20 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # Sunday: put Monday's issue in Buttondown as a draft right away, so it's waiting for review on Monday
+      # morning even if GitHub runs the Monday job late. The Monday job then updates or sends this same email.
+      - name: Put Monday's newsletter in Buttondown as a draft
+        if: github.event.schedule == '13 12 * * 0'
+        continue-on-error: true
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          NEWSLETTER_STATUS: draft
+        run: |
+          git pull --rebase -q
+          node scripts/newsletter.mjs --send
+          git add data/issues
+          git diff --cached --quiet || { git commit -m "Newsletter draft for Monday"; git pull --rebase; git push; }
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
 

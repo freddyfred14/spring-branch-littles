@@ -1,16 +1,13 @@
 {
-  "subject": "Sensory Santa, Nutcracker music and holiday lights at Memorial Park",
-  "preheader": "Plus: a free-parking Tyke Hike on Sunday and a library cocoa night.",
+  "subject": "Santa photos, holiday lights and Nutcracker music this week",
+  "preheader": "Three easy, festive outings close to home.",
   "intro": [
-    "The next two weeks are all about cozy holiday stuff close to home. Memorial Park has its holiday lights up through Jan 4, Memorial City is running a quieter Sensory Santa morning on Sunday, Dec 13, and the library is making room for hot cocoa and a movie on Dec 18.",
-    "Heads-up: SBISD's winter break starts Dec 21, and the library's Nutcracker music class moved to Wednesday, Dec 9 at 4:15 pm."
+    "The holidays are in full swing, and here are three easy ways to enjoy them close to home this week: photos with Santa at Memorial City (open daily through Dec 24), the holiday light display at Memorial Park (up through Jan 4), and a Nutcracker music-and-movement class for little ones at the Spring Branch Memorial library on Wednesday, Dec 9 at 4:15 pm."
   ],
   "picks": [
+    "2026-11-06-memorial-city-photos-with-santa",
     "2026-12-05-memorial-park-holiday-lights",
-    "2026-12-09-sbm-library-nutcracker-sing-move-play",
-    "2026-12-13-memorial-city-sensory-santa",
-    "2026-12-13-arboretum-tyke-hikes-espanol",
-    "2026-12-18-sbm-library-hot-cocoa-movie"
+    "2026-12-09-sbm-library-nutcracker-sing-move-play"
   ],
   "restaurants": [
     "feges-bbq-spring-branch",
@@ -20,5 +17,14 @@
   "posts": [
     "last-week-before-winter-break-little-kids",
     "late-talker-toddler-when-to-check"
-  ]
+  ],
+  "picksHeading": "This week",
+  "hide": [
+    "story",
+    "weekly",
+    "eats",
+    "posts",
+    "calendar"
+  ],
+  "allowShort": true
 }
