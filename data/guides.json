@@ -1,5 +1,44 @@
 [
   {
+    "id": "winter-break-kids-spring-branch-memorial-2026",
+    "title": "Winter break with kids in Spring Branch & Memorial (2026)",
+    "description": "Free and cheap things to do with little kids over SBISD's winter break, Dec 21–Jan 4: holiday lights, Santa, free indoor play, parks and kids-eat-free nights.",
+    "intro": [
+      "Spring Branch ISD is out for two full weeks, Monday Dec 21 through Monday Jan 4, and with babies and toddlers at home too, that's a lot of days to fill. The trick is a loose rhythm: one outing in the morning, something easy at home in the afternoon, and a few anchors planned before the break starts.",
+      "The first few days still feel like the holidays. Santa is at Memorial City Mall through Christmas Eve (reserve a photo slot online), the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and the Houston Arboretum's toddler Tyke Hike runs on Monday Dec 21. If you don't mind the drive into town, Children's Museum Houston's Polar Palooza winter festival runs through Jan 4 (tickets required).",
+      "After Christmas, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before. We'll add winter-break events here as they're announced."
+    ],
+    "items": [
+      "event:2026-sbisd-winter-break",
+      "event:2026-11-06-memorial-city-photos-with-santa",
+      "event:2026-12-05-memorial-park-holiday-lights",
+      "weekly:arboretum-tyke-hikes",
+      "place:frolics-castle",
+      "place:christ-the-king-play",
+      "place:spring-branch-memorial-library",
+      "place:ring-library",
+      "place:hillendahl-library",
+      "place:houston-arboretum",
+      "place:terry-hershey-park",
+      "place:memorial-park-playground",
+      "place:haden-park",
+      "place:edith-moore-sanctuary",
+      "eats:feges-bbq-spring-branch",
+      "eats:union-kitchen-memorial",
+      "eats:lazy-oaks-beer-garden"
+    ],
+    "tips": [
+      "Plan one outing a day and keep it before nap time. Two weeks is long; nobody needs to do everything.",
+      "Libraries usually close or shorten hours around Christmas and New Year's, and storytimes often pause over the break. Check the branch calendar before you go.",
+      "Save the indoor spots for cold or rainy days, and go right at opening: on the first wet morning of the break, everyone has the same idea.",
+      "Frolic's Castle requires socks, and it gets busier once school is out. Weekday mornings are still the quietest.",
+      "The Memorial Park lights listing doesn't give nightly hours. Go early in the evening with little ones, bundle up, and check the park's site first.",
+      "Kids-eat-free nights can change over the holidays. Call the restaurant before you go."
+    ],
+    "updated": "2026-12-08",
+    "expires": "2027-01-05"
+  },
+  {
     "id": "thanksgiving-break-spring-branch-2026",
     "title": "Thanksgiving break with kids in Spring Branch & Memorial (2026)",
     "description": "Free and cheap things to do with kids during SBISD's Thanksgiving break, Nov 23–27: storytimes, parks, free indoor play and kids-eat-free nights.",
@@ -68,20 +107,19 @@
   {
     "id": "holiday-events-santa-kids-spring-branch-memorial-2026",
     "title": "Holiday events & free Santa photos with kids near Spring Branch & Memorial (2026)",
-    "description": "Free Santa photos and a Frozen movie night, library crafts, a Polar Express day and a cocoa-and-movie night for kids near Spring Branch & Memorial, Dec 2–18.",
+    "description": "Santa photos (including a quiet sensory Santa), Memorial Park's holiday lights, a Polar Express day and a cocoa-and-movie night near Spring Branch, Dec 9–24.",
     "intro": [
-      "December is the best month of the year for free kids’ events around Spring Branch and Memorial, and most of them land before SBISD’s winter break starts on Dec 21. Here’s what’s still ahead, with the dates in one place so you can plan around naps and school pickups.",
-      "This week, Spring Branch Memorial Library has a free pinecone gnome craft for ages 4 to 8 on Wed Dec 2 after school. On Fri Dec 4, Memorial Park’s Neighborhood Nights turns into a holiday movie night: Frozen on the lawn at 6 pm, plus photos with Santa, Anna and Elsa. On Sat Dec 5, pick a crafty morning at the Houston Arboretum’s Homemade Holidays workshop (ages 5 and up) or a big night out at the Mayor’s Deck the Hall tree lighting downtown, which ends with fireworks.",
-      "Later in the month: homeschoolers ages 6 and up can make snow slime at the library on Mon Dec 7 (registration required), Children’s Museum Houston has a Polar Express day on Sat Dec 12 during its Polar Palooza winter festival, and on Fri Dec 18, the last school day before the break, the library hosts free hot cocoa and a holiday movie, pajamas encouraged. For quieter mornings, the free weekly baby and toddler storytimes keep running. We’ll add more lights, Santa visits and holiday storytimes as they’re announced."
+      "December is the best month of the year for free kids' events around Spring Branch and Memorial, and most of them land before SBISD's winter break starts on Dec 21. Here's what's still ahead, with the dates in one place so you can plan around naps and school pickups.",
+      "This week, Spring Branch Memorial Library has a free Nutcracker sing-move-and-play class for toddlers and preschoolers on Wed Dec 9 after school. Santa is at Memorial City Mall through Dec 24 (reserve a photo slot online), and on Sun Dec 13 there's a quieter Sensory Santa from 9 to 10 am, before the mall gets busy. The free holiday lights on Memorial Park's Eastern Glades are up through Jan 4.",
+      "Later in the month: Children's Museum Houston has a Polar Express day on Sat Dec 12 during its Polar Palooza winter festival, the Arboretum runs a Spanish-language Tyke Hike on Sun Dec 13, and on Fri Dec 18, the last school day before the break, the library hosts free hot cocoa and a holiday movie, pajamas encouraged. For quieter mornings, the free weekly baby and toddler storytimes keep running. Planning the two weeks off? See our winter-break guide."
     ],
     "items": [
+      "event:2026-12-09-sbm-library-nutcracker-sing-move-play",
       "event:2026-11-06-memorial-city-photos-with-santa",
       "event:2026-12-13-memorial-city-sensory-santa",
-      "event:2026-12-04-memorial-park-neighborhood-nights-holiday",
-      "event:2026-12-05-arboretum-homemade-holidays",
-      "event:2026-12-05-deck-the-hall",
-      "event:2026-12-07-sbm-library-homeschool-snow-slime",
+      "event:2026-12-05-memorial-park-holiday-lights",
       "event:2026-12-12-cmh-polar-palooza-polar-express",
+      "event:2026-12-13-arboretum-tyke-hikes-espanol",
       "event:2026-12-18-sbm-library-hot-cocoa-movie",
       "event:2026-sbisd-winter-break",
       "weekly:sbm-baby-bouncers",
@@ -90,20 +128,18 @@
       "place:spring-branch-memorial-library",
       "place:houston-arboretum",
       "place:memorial-park-playground",
-      "place:citycentre",
       "place:frolics-castle"
     ],
     "tips": [
-      "Neighborhood Nights doesn’t allow strollers or bikes. Bring a blanket, a carrier for the baby and layers: the lawn gets cold once the sun goes down.",
-      "Homemade Holidays has two sessions (11 am and 1 pm), each with its own tickets. Book early, and dress kids in clothes that can get sticky.",
-      "The library’s gnome craft is after school (4:15 to 5:15 pm) and the listing doesn’t mention registration. Call the branch the day before to check whether you need a ticket.",
-      "The snow-slime hangout needs registration and parents help kids under 8. The cocoa movie night is listed for families, kids and tweens, so a preschooler in pajamas fits right in.",
-      "Polar Palooza needs museum admission tickets, and the museum hasn’t posted exact times for the Polar Express day yet. Check its site before you go; it’s an easy indoor plan if the weather turns.",
-      "Toddler not a fan of Santa? Totally normal. A wave from across the lawn still counts as a holiday photo.",
-      "Outdoor holiday events can change for weather. Check the listing the morning of."
+      "Santa photo hours at Memorial City run longer as Christmas gets closer, and slots fill up. Reserve online, and aim for a weekday morning with toddlers.",
+      "Sensory Santa (Sun Dec 13, 9–10 am) is the gentler option for kids who don't love noise and crowds. The listing doesn't show a price, so check the reservation page.",
+      "The Nutcracker class and the Spanish Tyke Hike listings don't say whether registration is needed. Call the day before.",
+      "Polar Palooza needs museum admission tickets, and the museum hasn't posted exact times for the Polar Express day. Check its site before you go; it's an easy indoor plan if the weather turns.",
+      "The cocoa movie night is listed for families, kids and tweens, so a preschooler in pajamas fits right in.",
+      "Toddler not a fan of Santa? Totally normal. A wave from across the room still counts as a holiday photo."
     ],
-    "updated": "2026-12-02",
-    "expires": "2026-12-19"
+    "updated": "2026-12-08",
+    "expires": "2026-12-24"
   },
   {
     "id": "rainy-day-free-indoor-play-kids-spring-branch-memorial",

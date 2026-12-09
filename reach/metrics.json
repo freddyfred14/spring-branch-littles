@@ -297,5 +297,26 @@
     "issuesSent": 6,
     "upcomingEvents": 6,
     "guides": 4
+  },
+  {
+    "date": "2026-12-08",
+    "newsletterSubscribers": 115,
+    "newSubscribers7d": 0,
+    "newBySource7d": {},
+    "lastIssue": {
+      "subject": "Santa photos, holiday lights and Nutcracker music this week",
+      "sent": "2026-12-08T02:57:52.618789Z",
+      "recipients": 115,
+      "openRate": 73,
+      "clickRate": 7.8,
+      "unsubscribes": 0
+    },
+    "instagramFollowers": null,
+    "visits7d": null,
+    "topPages": null,
+    "topReferrers": null,
+    "issuesSent": 7,
+    "upcomingEvents": 7,
+    "guides": 4
   }
 ]

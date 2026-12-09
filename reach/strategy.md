@@ -1,6 +1,6 @@
 # Spring Branch Littles: 90-day growth strategy
 
-Written 2026-10-25; updated 2026-12-02. Change only when our data says so.
+Written 2026-10-25; updated 2026-12-08. Change only when our data says so.
 
 ## Positioning
 
@@ -22,7 +22,7 @@ Day 0 = Oct 26, 2026 (first issue). **Reset 2026-12-02 to a no-owner baseline** 
 
 **The base math (Dec 2):** 115 now and 0 signups for 21 days, so the honest floor is flat. Zero-owner levers: the `/thanks/` share prompt and a tagged guides line in the newsletter (both need building), Google on 4 guides, the auto-posted Instagram carousels. Together maybe +1–2 a week by January. Owner posts (~20 each, proven in launch week) and ads are upside, not in the base.
 
-**History:** day 8: 114, ~4 in 5 from Facebook links. Day 15: reset to 140/260/400 (no posts for two weeks). Day 30 (Nov 24): 115, missed 140. **Day 37 (Dec 2): 115; weekly signups 11 → 3 → 1 → 0 → 0 → 0.**
+**History:** day 8: 114, ~4 in 5 from Facebook links. Day 15: reset to 140/260/400 (no posts for two weeks). Day 30 (Nov 24): 115, missed 140. **Day 37 (Dec 2): 115; weekly signups 11 → 3 → 1 → 0 → 0 → 0.** Day 43 (Dec 8): 115, a fourth week at 0; issue 7 hit 73% opens (best yet). Base targets unchanged.
 
 **Update 2026-12-02 (day 37): the no-owner reset.** The Nov 17 rule said: no tagged signup by Dec 1 → reset to a no-owner baseline and rank zero-owner-time growth first. Nothing tagged, no reply in five weeks, so the rule triggered. Retention is still excellent (six issues, 58–72% opens, one unsubscribe), so the product isn't the problem; reach stopped when posting stopped. **What changes:** plans carry no to-dos, just one optional ready-made post and a one-word reply. Agent Reach puts its effort into guides, the newsletter and requests for site features. **What brings it back:** any reply from the owner, or any tagged owner signup, restores the one-post-a-week plan the same week.
 
@@ -48,7 +48,7 @@ Ranked by expected subscribers per hour of the owner's time, then per dollar. **
 | When | What's happening | What we do |
 |---|---|---|
 | Oct 26–Nov 29 | Launch, Halloween, Thanksgiving break | Done: launch-week posts (~100 signups); November posts never went out |
-| Dec 2–18 | Holiday events, 2–3 weeks before winter break | Holiday guide refreshed; optional post `fb-december-1`; winter-break guide once listings exist |
+| Dec 2–18 | Holiday events, 2–3 weeks before winter break | Holiday guide refreshed; **winter-break guide published Dec 8**; optional post `fb-winterbreak-1` (best slot Sun Dec 13) |
 | Dec 21–Jan 4 | SBISD winter break | Winter-break and rainy-day guides; newsletter guides line |
 | Jan 5–23 | Back to school, New Year routines | If the owner is back: storytime-guide posts (E12), partner email (E6), press pitch (E11). If not: guides and site features only |
 

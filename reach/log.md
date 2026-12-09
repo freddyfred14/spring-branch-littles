@@ -2,6 +2,18 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-08 · Tuesday full run (ran 6 pm CST) · focus: winter break is 13 days out; publish the guide
+- Metrics: **115 subscribers** (flat). 7d: **0 new** for the fourth straight week (`newBySource7d` empty), so no `fb-december-1`, `text-december` or `ig-story-weekend-dec5` signups. Issue 7 ("Santa photos, holiday lights and Nutcracker music this week", sent **Mon Dec 7, 8:57 pm CST** to 115, the latest send yet): **73% opens (best ever), 7.8% clicks, 0 unsubs**. Visits, conversion and IG still null. 7 upcoming events, 4 guides before today. Owner logged nothing (no reply in six weeks).
+- Scored: **E14 missed** (0 Google signups by Dec 8, threshold 1+). **Iterate:** zero cost, keeps running to Jan 23 with a 1+ bar; asked for visits by referrer so it can be judged on more than signups. E15/E16 still waiting on build. `fb-december-1` retired unposted; the optional post is now `fb-winterbreak-1`.
+- Guide: **published `winter-break-kids-spring-branch-memorial-2026`** (Dec 21–Jan 4; expires Jan 5): Santa at Memorial City to Dec 24, Memorial Park holiday lights to Jan 4, the Dec 21 Tyke Hike, Frolic's Castle, Christ the King, 3 libraries, 4 parks/nature spots, 3 eats. Only 2 dated listings cover the break; published anyway because the planning window is now and the places are genuinely useful (strategy calendar updated, the reason is in the playbook). Also refreshed the holiday guide (past events out; Nutcracker Dec 9, Sensory Santa and Spanish Tyke Hike Dec 13, holiday lights in; new description, tips; expires Dec 24).
+- Blog ideas +3 (below the still-unused Christmas-morning idea): New Year's Eve with little kids, stomach bugs after holiday gatherings, siblings and new toys.
+- Targets: no new entries (53, past the 50 goal); no partner or group contact to record.
+- Strategy: day-43 history line and calendar row only (no target change; the data didn't call for one).
+- Playbook v0.8: E14 result in the scorecard, "publish break guides from evergreen listings" and stale "Story of the week" pitfalls, issue-7 retention note.
+- Plan + kit: `plans/2026-12-08.md`, `kits/2026-12-08.md`. **No to-dos.** Optional: §1 winter-break post Sun Dec 13, 7–9 pm (`fb-winterbreak-1`), §2 text (`text-winterbreak`), §3 Reel at the lights (`ig-winterbreak-reel`), §4 newsletter line for Claude (`newsletter`).
+- Requests: newsletter winter-break guide line from Sun Dec 13 (E16), `/thanks/` share prompt (E15), skip stale "Story of the week" (Greenside, Oct 24, still leads), winter-break research (6+ more listings), visits by referrer, IG followers, source labels.
+- `npm run check`: passes (20 warnings: 14 "never verified" listings plus 6 deals not verified in 30 days, all for the research agent).
+
 ## 2026-12-04 · Friday pulse (ran 3:30 pm CST) · focus: optional Sunday-night post, still zero owner time
 - Metrics: **115 subscribers** (flat). 7d: **0 new** for the fourth straight week (`newBySource7d` empty), so no `fb-december-1`, `text-december` or `ig-story-december` signups. Nov 30 issue holds at **65.2% opens, 8.7% clicks, 0 unsubs**. Visits, conversion and IG still null. 6 upcoming events, 4 guides. Owner logged nothing (no reply in six weeks).
 - Checked the listings: Neighborhood Nights tonight (Dec 4, 5 pm); Sat Dec 5 Arboretum Homemade Holidays (11 am, ages 5+, paid) and the Mayor's Deck the Hall downtown (start time TBA); the Dec 7 snow slime is now **full (waitlist)**, so I took it out of the Dec 2 kit's version B.
