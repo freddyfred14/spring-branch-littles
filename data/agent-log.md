@@ -2,6 +2,13 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-09 · Wednesday run
+
+- **Confirmed today:** HCPL Spring Branch Memorial calendar (Hot Cocoa & a Movie Dec 18, Baby Bouncer, Tiny Tykes; everything else in December is tween/teen/adult). Memorial City holidays page (Sensory Santa Dec 13, 9-10 am). Set `lastVerified` on those.
+- **Added/removed:** nothing. Snow Slime (Dec 7) ends its 2-day window tomorrow; remove it next run.
+- **Couldn't do:** Eventbrite (bot check blocks the page), HPL/Ring, Partiful, SBISD (blocks robots), deals and restaurant re-verification, news additions, link-report fixes. Searches returned only 2025 or out-of-area listings (Champions Park Dec 19 is 77069). The local calendar is still below the 8-12 target.
+- **Not confirmed:** Arboretum Tyke Hikes Mondays (Dec 14, 21) appear on its calendar but the weekly entry wasn't re-checked.
+
 ## 2026-12-06 · Sunday run
 
 - **Removed:** Spring Valley Village tree lighting (Dec 1), the Nutcracker class's original Dec 1 date (it was canceled) and Pinecone Gnomes (Dec 2). Dropped the Pinecone Gnomes item from the holiday guide and added the two Memorial City Santa events.
