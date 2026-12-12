@@ -2,6 +2,8 @@
 
 Newest first. The research agent adds an entry each run.
 
+- Friday weekend check (2026-12-11): confirmed 4, updated 0, removed 1 (Tyke Hikes en español Dec 13 is canceled on the Arboretum page). Not checked: Bunny Hive classes, weekly library programs. Weather: one undated Fox 26 report suggests heavy rain late Saturday into early Sunday; no organizer rain plans found, and I couldn't verify the forecast date.
+
 ## 2026-12-09 · Wednesday run
 
 - **Confirmed today:** HCPL Spring Branch Memorial calendar (Hot Cocoa & a Movie Dec 18, Baby Bouncer, Tiny Tykes; everything else in December is tween/teen/adult). Memorial City holidays page (Sensory Santa Dec 13, 9-10 am). Set `lastVerified` on those.
