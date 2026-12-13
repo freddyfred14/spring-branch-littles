@@ -1,4 +1,4 @@
-# Link check: 8 of 53 need a look
+# Link check: 8 of 54 need a look
 
 | Verdict | Kind | Listing | Status | Page title | Mentions listing | Link (→ redirect) |
 |---|---|---|---|---|---|---|
@@ -10,15 +10,16 @@
 | BROKEN (403) | deals | Free kids' meal | 403 |  | 0% | https://www.theunionkitchen.com/ |
 | WRONG PAGE? (doesn't mention it) | deals | Free kids' meal | 200 | blackeyedpea.com | 0% | https://www.blackeyedpea.com/ |
 | WRONG PAGE? (doesn't mention it) | news | Greenside, a family-friendly spot with a kids' play structure, is coming to Memorial City | 200 | Client Challenge | 0% | https://www.houstonchronicle.com/business/real-estate/article/retail-mixed-use-new-development-houston-21118226.php |
-| OK | events | Classical Sing Move Play: Music of the Nutcracker | 200 | CANCELED: Classical Sing Move Play: Music of the Nutcracker / Harris County Public Library | 100% | https://hcpl.bibliocommons.com/v2/events/6aee52b530b4d5b2f42c13e5 |
-| OK | events | Pinecone Gnomes craft | 200 | Pinecone Gnomes / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6aee4d870b801373af92678f |
 | OK | events | Neighborhood Nights: Holiday Edition | 200 | Neighborhood Nights: Holiday Edition, presented by H-E-B - Memorial Park Conservancy | 100% | https://www.memorialparkconservancy.org/event/neighborhood-nights-presented-by-h-e-b-holiday-edition/ |
 | OK | events | Mayor's Deck the Hall tree lighting | 200 | Reliant Presents Deck the Hall | 100% | https://cohips.houstontx.gov/deckthehall/index.html |
 | OK | events | Homemade Holidays wreath and ornament workshop | 200 | Homemade Holidays - Houston Arboretum & Nature Center | 80% | https://houstonarboretum.org/event/homemade-holidays/2026-12-05/1/ |
 | OK | events | Homeschool Hangout: Make Snow Slime | 200 | Homeschool Hangout: Make Snow Slime / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6af366905ea4c386b3ed45dd |
 | OK | events | Hot Cocoa & a Movie | 200 | Hot Cocoa & a Movie / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6aee4c0c938566ae4f57c07e |
 | OK | events | Polar Palooza: Polar Express day | 200 | Polar Palooza 2026 presented by Bank of Texas / Children&#x27;s Museum Houston | 100% | https://www.cmhouston.org/events/polar-palooza |
-| OK | events | Holiday Tree Lighting at Spring Valley Village | 200 | 2026 Holiday Tree Lighting / Spring Valley, TX - Official Website | 100% | https://www.springvalleytx.com/467/Holiday-Tree-Lighting |
+| OK | events | Classical Sing Move Play: Music of the Nutcracker | 200 | Rescheduled! Classical Sing Move Play: Music of the Nutcracker / Harris County Public Libr | 100% | https://hcpl.bibliocommons.com/v2/events/6b11dc5fbc2a23003352e2cf |
+| OK | events | Sensory Santa at Memorial City | 200 | 2026 Holiday | 100% | https://www.memorialcity.com/holidays |
+| OK | events | Photos with Santa at Memorial City | 200 | 2026 Holiday | 100% | https://www.memorialcity.com/holidays |
+| OK | events | Holiday Lights at Memorial Park | 200 | Holiday Lights at Memorial Park - Memorial Park Conservancy | 100% | https://www.memorialparkconservancy.org/event/holiday-lights-at-memorial-park/ |
 | OK | recurring | Hatchlings outdoor play for babies | 200 | Hatchlings - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/hatchlings/2026-11-04/ |
 | OK | recurring | Tiny Tykes storytime | 200 | Events / Harris County Public Library / BiblioCommons | 67% | https://hcpl.bibliocommons.com/v2/events?q=Tiny%20Tykes |
 | OK | recurring | Stories & Crafts in the Cabin | 200 | Programs/ Edith Moore / Birds Houston | 100% | https://birdshouston.org/conservation/sanctuaries/edith-moore/programs.html |
