@@ -3060,5 +3060,105 @@
     "image": "/img/blog/christmas-morning-toddler-preschooler.jpg",
     "imageAlt": "Illustration: A warm, realistic, candid photo in a cozy Houston living room on Christmas morning, landscape",
     "imageCredit": "AI illustration"
+  },
+  {
+    "id": "holiday-mental-load-parents",
+    "type": "article",
+    "medical": false,
+    "title": "Who remembered the teacher gift? The holiday mental load is real work.",
+    "date": "2026-12-13",
+    "summary": "The holidays don't just add chores. They add a hundred things to remember. Here's what research says about the invisible load, and how to share it before winter break.",
+    "imagePrompt": "A warm, realistic, candid photo at a kitchen table in a Houston home on a December evening, landscape. A Chinese American dad in his early forties with black-framed glasses and a gray hoodie jots on a notepad while his 18-month-old daughter on his lap grabs for the pencil. His wife, a Chinese American mom in her late thirties with a short bob and a green sweater, leans in laughing, holding a mug, as their 4-year-old son kneels on a chair to tape a paper snowflake to the window. Warm lamp light, plain wall above. No readable text, signs, logos or brand names.",
+    "body": [
+      "It's 10 pm and you just remembered the class party needs napkins by Thursday. Also: the pajama-day shirt, the gift for Grandpa, the cousin with the nut allergy, and whether anyone has bought tape. Nobody asked you to keep this list. You just know you're the one keeping it.",
+      "That background hum has a name: the mental load. And in December, it gets turned all the way up.",
+      "This isn't a post about doing more. It's about seeing the work clearly, so it can be shared, shrunk or dropped.",
+      "## The invisible part of the to-do list",
+      "Sociologist Allison Daminger interviewed [35 sets of parents](https://evidencebasedliving.human.cornell.edu/blog/women-carry-most-of-the-mental-load-of-running-a-household) and broke this \"thinking work\" into four steps: **anticipate** a need, **identify** options, **decide**, and **monitor** that it actually happened. In her study, women were much more likely to handle the anticipating and monitoring. Deciding was roughly equal.",
+      "That matches how it feels in a lot of homes. One partner says, \"Just tell me what to buy!\" and means it kindly. But noticing that something needs buying, and checking later that it got bought, is the hidden part of the job.",
+      "Holidays pile on exactly that kind of work: dates, gifts, travel, school events, food, family feelings. It's all anticipating and monitoring.",
+      "## What the numbers say",
+      "This isn't just your house. In a [2026 Pew Research Center survey of working parents](https://www.pewresearch.org/social-trends/2026/06/16/how-working-parents-divide-family-responsibilities/), among mom-and-dad couples where both work full time, 52% said the mom does more of the day-to-day parenting tasks. Only 10% said the dad does more.",
+      "The split matters for how people feel. In the same survey, 65% of those moms who share parenting tasks equally were satisfied with the arrangement, compared with 22% of moms who do more.",
+      "An [Arizona State study of 393 mothers](https://news.asu.edu/20190122-discoveries-asu-study-invisible-labor-can-negatively-impact-well-being-mothers) found that almost 9 in 10 felt solely responsible for organizing the family's schedules. Feeling solely responsible for the kids' well-being was linked to lower life satisfaction and lower satisfaction with their partnership. The researchers were careful to say this shows a link, not proof of cause, and the moms were mostly upper-middle-class, so it isn't the whole picture.",
+      "And December makes everything louder. In an [American Psychological Association poll](https://www.apa.org/news/press/releases/2023/11/holiday-season-stress), 89% of U.S. adults said something about the holidays stresses them out. Money topped the list at 58%, followed by finding the right gifts at 40%.",
+      "A note for every kind of family: most of this research looked at moms and dads. Two-mom and two-dad households, single parents and grandparents raising kids carry this load too. The fix is the same: make the work visible and decide on purpose who holds what.",
+      "## Share the whole job, not just the errand",
+      "Handing off \"buy the teacher gift\" still leaves you remembering it, checking it and worrying about it. Handing off **the teacher gift**, start to finish, actually lightens your head.",
+      "- **Do a 15-minute brain dump together.** Write down every holiday thing either of you is tracking. Seeing it on paper is often the moment a partner says, \"Wait, you've been holding all this?\"",
+      "- **Split by whole projects.** One person owns travel. One owns school stuff. One owns gifts for one side of the family. The owner notices, decides and follows through.",
+      "- **Agree that \"done differently\" is still done.** If the other person wraps gifts in grocery bags, that's their call. Re-doing it puts the job right back on your list.",
+      "- **Use one shared list.** A note on both phones or a sheet on the fridge, so nothing lives only in one person's head.",
+      "- **Solo parent?** Your \"partner\" might be a grandparent, a neighbor or a friend from preschool pickup. Ask for a whole job: \"Can you own the cookie swap this year?\"",
+      "## Shrink the list before you split it",
+      "The [APA's holiday tips for parents](https://www.apa.org/topics/parenting/holiday) are refreshingly simple: set realistic expectations, focus on the most important things, and remember the season is short. Anything that doesn't get done can wait for January.",
+      "- **Pick your three.** Ask everyone, kids included, which traditions they'd miss. Keep those. Quietly let the rest go.",
+      "- **Choose \"good enough\" on purpose.** Store-bought cookies for the class party. Gift cards for the teachers. A short visit instead of a long one.",
+      "- **Lower the gift math.** Since gifts and money are the top stressors, a family spending cap or a name draw for adults can take a whole category off your mind.",
+      "- **Protect one quiet hour.** Winter break starts Dec 21. Put one hour on the calendar that belongs to you, and have someone else own the kids during it.",
+      "## Try this week",
+      "- Tonight, write down everything holiday-related in your head. All of it.",
+      "- Pick a 15-minute slot this weekend to go over the list with whoever shares your load.",
+      "- Hand off two whole projects, start to finish.",
+      "- Cross off one thing nobody will miss.",
+      "If you're the one who always remembers, that's a real skill, and a real job. You don't have to give it up. You just don't have to do all of it alone. The magic your kids remember won't come from a perfect list. It'll come from a parent who had a little room left to enjoy it."
+    ],
+    "sources": [
+      {
+        "label": "Pew Research Center. How Working Parents Divide Family Responsibilities. 2026.",
+        "url": "https://www.pewresearch.org/social-trends/2026/06/16/how-working-parents-divide-family-responsibilities/"
+      },
+      {
+        "label": "Arizona State University News. Invisible labor can negatively impact well-being in mothers (on Ciciolla & Luthar, Sex Roles). 2019.",
+        "url": "https://news.asu.edu/20190122-discoveries-asu-study-invisible-labor-can-negatively-impact-well-being-mothers"
+      },
+      {
+        "label": "Cornell University, Evidence-Based Living. Women carry most of the mental load of running a household (on Daminger, American Sociological Review, 2019).",
+        "url": "https://evidencebasedliving.human.cornell.edu/blog/women-carry-most-of-the-mental-load-of-running-a-household"
+      },
+      {
+        "label": "American Psychological Association. Stress in America: holiday season stress poll. 2023.",
+        "url": "https://www.apa.org/news/press/releases/2023/11/holiday-season-stress"
+      },
+      {
+        "label": "American Psychological Association. Tips for parents on managing holiday stress.",
+        "url": "https://www.apa.org/topics/parenting/holiday"
+      }
+    ],
+    "instagram": {
+      "cover": {
+        "label": "PARENT TALK",
+        "headline": "Who's holding",
+        "highlight": "the holiday list?",
+        "subhead": "The mental load is real work. Here's how to share it.",
+        "scene": "A Chinese American dad in his early forties with black-framed glasses and a gray hoodie jots on a notepad at a kitchen table, his 18-month-old daughter on his lap grabbing the pencil. His wife, with a short bob and a green sweater, leans in laughing with a mug as their 4-year-old son kneels on a chair taping a paper snowflake to the window. Warm lamp light; action low, plain wall above."
+      },
+      "takeaways": {
+        "title": "Share the whole job,",
+        "highlight": "not just the errand.",
+        "points": [
+          {
+            "heading": "Thinking is work too.",
+            "text": "Noticing a need, finding options, deciding and checking it got done. The noticing and checking are the hidden part."
+          },
+          {
+            "heading": "It's not just your house.",
+            "text": "In a 2026 Pew survey of dual full-time couples, 52% said mom does more of the day-to-day parenting tasks."
+          },
+          {
+            "heading": "Hand off whole projects.",
+            "text": "One person owns travel, one owns school stuff. The owner notices, decides and follows through, their way."
+          },
+          {
+            "heading": "Shrink before you split.",
+            "text": "Keep the three traditions your family would miss. Let the rest wait for January."
+          }
+        ]
+      },
+      "caption": "Class party napkins. Pajama day. Grandpa's gift. The cousin's nut allergy. Who's keeping that list in your house?\n\nThe holidays don't just add chores. They add a hundred things to remember.\nResearchers call it cognitive labor: noticing a need, finding options, deciding and checking it got done.\nThe fix isn't doing more. It's handing off whole projects, start to finish, and letting \"done differently\" count as done.\n\nWhat's one holiday job you're handing off this year?\n\nFull article at the link in our bio. Follow @springbranchlittles for kid-friendly plans in Spring Branch & Memorial.\n\n#mentalload #momlife #parentinglife #houstonmoms #houstonparents #springbranch #memorialhouston"
+    },
+    "image": "/img/blog/holiday-mental-load-parents.jpg",
+    "imageAlt": "Illustration: A warm, realistic, candid photo at a kitchen table in a Houston home on a December evening, landscape",
+    "imageCredit": "AI illustration"
   }
 ]
