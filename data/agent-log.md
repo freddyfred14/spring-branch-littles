@@ -2,6 +2,14 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-13 · Sunday run
+
+- **Removed:** Neighborhood Nights (Dec 4), Deck the Hall (Dec 5), Homemade Holidays (Dec 5), Snow Slime (Dec 7) and the Nutcracker class (Dec 9), all over.
+- **Confirmed today:** HCPL Spring Branch Memorial calendar (Baby Bouncer Dec 16, Tiny Tykes Dec 17, Hot Cocoa & a Movie Dec 18; everything else through January is tween, teen or adult, so nothing to add). Memorial City holidays page (Sensory Santa Dec 13, 9-10 am). Arboretum Tyke Hikes: extended the weekly entry to Dec 14 and 21, Jan 11, 18 and 25, Feb 1, 8 and 22, Mar 1 and 15 (9:30 and 10:30 am).
+- **Newsletter:** wrote `drafts/2026-12-14.json` with only 3 local picks (Santa photos, Memorial Park lights, Hot Cocoa & a Movie); I found nothing local for the weekend of Dec 19-20. Story of the week: Camp Logan Playground (Greenside was last week's).
+- **Couldn't do:** Eventbrite (bot check) and Partiful; HPL/Ring (page loads but the Ring and Hillendahl listings weren't checked); SBISD (blocks robots); deals and restaurant re-verification; new news items (searches found nothing current); link-report fixes (remaining BROKEN/WRONG PAGE rows are robot blocks or generic search links, and I didn't find better pages). Searches for Dec 2026 events near 77024/77055, the Villages and winter break camps found nothing confirmable (Little Gym Memorial and Houston School of Art camps lead, no 2026 dates). The local calendar is well below the 8-12 target.
+- **Photo idea:** Holiday Lights at Memorial Park; the Camp Logan Playground construction.
+
 - Friday weekend check (2026-12-11): confirmed 4, updated 0, removed 1 (Tyke Hikes en español Dec 13 is canceled on the Arboretum page). Not checked: Bunny Hive classes, weekly library programs. Weather: one undated Fox 26 report suggests heavy rain late Saturday into early Sunday; no organizer rain plans found, and I couldn't verify the forecast date.
 
 ## 2026-12-09 · Wednesday run
