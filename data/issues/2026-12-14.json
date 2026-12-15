@@ -1,14 +1,56 @@
 {
   "date": "2026-12-14",
-  "subject": "Twinkle lights by bike and a Nutcracker day for little ones",
-  "preheader": "Two magical holiday outings as winter break begins.",
+  "subject": "5 magical holiday outings: Zoo Lights, Santa, a lights bike ride and more",
+  "preheader": "Holiday lights, Santa photos and a Nutcracker day as winter break begins.",
   "intro": [
-    "The countdown is on! With winter break almost here, this week is about soaking up the holiday magic together. Bundle the kids into bike seats and trailers for a free, slow-rolling ride past the Heights' famous holiday lights on Friday, then kick off break on Monday with a whole Nutcracker day at the Children's Museum: dancers, storytime and paint-your-own nutcrackers. Hot cocoa optional, memories guaranteed."
+    "The countdown is on! With winter break almost here, this week is all about soaking up the holiday magic together. Grab Santa photos at Memorial City and stroll the free lights at Memorial Park close to home, or make a night of it at the Houston Zoo's Zoo Lights. On Friday, bundle the kids into bike seats and trailers for a free, slow-rolling ride past the Heights' holiday lights, then kick off break on Monday with a whole Nutcracker day at the Children's Museum. Hot cocoa optional, memories guaranteed."
   ],
   "sections": [
     {
       "heading": "This week's holiday picks",
       "items": [
+        {
+          "image": {
+            "src": "https://springbranchlittles.com/img/events/2026-11-06-memorial-city-photos-with-santa-800.jpg",
+            "alt": "Illustration: A smiling toddler and a preschooler sit next to a friendly Santa in a decorated mall holiday set, a parent behind the camera laughing"
+          },
+          "title": "Photos with Santa at Memorial City",
+          "when": "Dec 14 – Dec 24 · See listing for times",
+          "where": "Memorial City Mall, 303 Memorial City Way",
+          "ages": "Babies, Toddlers, Preschool, Elementary",
+          "cost": "Paid",
+          "description": "Santa photos at the mall through Dec 24. Hours run longer as Christmas gets closer (Dec 13-18: Mon-Thu 10 am-8 pm, Fri-Sat 10 am-9 pm, Sun 11 am-7 pm). Reserve a slot online; the page lists no price.",
+          "url": "https://springbranchlittles.com/events/2026-11-06-memorial-city-photos-with-santa/",
+          "tentative": false
+        },
+        {
+          "image": {
+            "src": "https://springbranchlittles.com/img/events/2026-12-05-memorial-park-holiday-lights-800.jpg",
+            "alt": "Illustration: A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder"
+          },
+          "title": "Holiday Lights at Memorial Park",
+          "when": "Dec 14 – Jan 4 · See listing for times",
+          "where": "Memorial Park, Clay Family Eastern Glades, 7575 N Picnic Ln",
+          "ages": "Babies, Toddlers, Preschool, Elementary",
+          "cost": "Free",
+          "description": "A holiday light display on the Eastern Glades with a tree for family photos, up through Jan 4. The page lists no nightly hours or price; bundle up and check the park's hours.",
+          "url": "https://springbranchlittles.com/events/2026-12-05-memorial-park-holiday-lights/",
+          "tentative": false
+        },
+        {
+          "image": {
+            "src": "https://springbranchlittles.com/img/events/2026-zoo-lights-800.jpg",
+            "alt": "Illustration: A family with a toddler on dad's shoulders and a preschooler holding mom's hand, walking under glowing animal-shaped lanterns and trees wrapped in twinkling holiday lights at a zoo at night, faces lit with wonder, gentle fake snow falling"
+          },
+          "title": "Zoo Lights at the Houston Zoo",
+          "when": "Dec 14 – Jan 3 · 5:30 pm–10:30 pm",
+          "where": "Houston Zoo, 6200 Hermann Park Dr",
+          "ages": "Babies, Toddlers, Preschool, Elementary",
+          "cost": "Tickets required (buy online)",
+          "description": "The zoo glows with animal lanterns, light-wrapped oaks, Candy Cane Lane, s'mores stations and nightly \"snow\" in the Frosted Forest. Santa's Workshop is open through Dec 23. 5:30–10:30 pm nightly, last entry 9:30; closed Dec 9 and Dec 24.",
+          "url": "https://springbranchlittles.com/events/2026-zoo-lights/",
+          "tentative": false
+        },
         {
           "image": {
             "src": "https://springbranchlittles.com/img/events/2026-12-18-heights-holiday-lights-bike-ride-800.jpg",
@@ -42,5 +84,5 @@
   ],
   "buttondownId": "em_132dekfvg99v49tk1z9hn5myqq",
   "status": "draft",
-  "sentAt": "2026-12-15T00:55:02.451Z"
+  "sentAt": "2026-12-15T00:58:03.751Z"
 }
