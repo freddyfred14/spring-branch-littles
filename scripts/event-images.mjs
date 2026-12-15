@@ -26,28 +26,28 @@ if (!KEY && !DRY) {
 const REDO = !!process.env.REDO;
 const RULES = "No text, no words, no signs, no logos, no brand names, no recognizable real people or real landmarks. Nothing scary.";
 
-// Every image captures a real moment of joy, but the look varies so the site doesn't feel like one stock shoot.
-const JOY = "Capture a moment of real joy: big genuine smiles and laughter, kids mid-action (jumping, dancing, reaching, giggling, pointing in wonder) and grown-ups laughing along with them. Lively and full of energy, never posed or stiff.";
+// Pleasant, realistic lifestyle photos of ordinary families enjoying the moment. The look varies a little so
+// the site doesn't feel like one photo shoot, and expressions vary person to person so nobody looks staged.
+const MOOD = "A pleasant, realistic lifestyle photo of an ordinary family simply enjoying the moment, like a candid shot a friend took. Relaxed, natural expressions that differ from person to person: a soft smile, quiet wonder, a kid chatting or looking at something, maybe one laughing. Everyday clothes, natural skin and hair, nothing exaggerated, staged or overly polished.";
 const LOOKS = [
-  "Bright, joyful lifestyle photograph, landscape 3:2, vivid true-to-life colors, lighting that fits the scene, shot like a family magazine cover.",
-  "Candid documentary-style photograph, landscape 3:2, warm glowing light that fits the scene, a little motion in the frame.",
-  "Close-up joyful photograph, landscape 3:2, shallow depth of field, rich colors, faces full of delight.",
-  "Wide, festive photograph, landscape 3:2, a colorful scene bustling with happy families.",
-  "Playful, high-energy snapshot, landscape 3:2, bold cheerful colors, caught mid-laugh.",
+  "Natural-light lifestyle photograph, landscape 3:2, true-to-life colors, lighting that fits the scene.",
+  "Candid documentary-style photograph, landscape 3:2, soft warm light that fits the scene.",
+  "Lifestyle photograph from a little distance, landscape 3:2, the family small in a real setting.",
+  "Close, candid photograph, landscape 3:2, shallow depth of field, gentle natural colors.",
 ];
 // Who's in the picture rotates, so every kind of Houston family shows up across the site. A prompt that already
 // says who the people are keeps its own casting.
 const CASTS = [
-  "a Black mom and her two kids, with a Latino dad and his daughter nearby",
-  "an East Asian dad and his toddler son, next to a white mom with twin girls",
-  "a South Asian grandmother with her grandkids, and a Black dad with his son",
-  "a Latina mom with a baby on her hip and her preschool daughter, beside a Middle Eastern family",
-  "two moms with their multiracial son, and an East Asian family with a toddler",
-  "a white dad with his daughter on his shoulders, next to a Black grandmother and her grandson",
-  "a Middle Eastern mom in a hijab with her two boys, and a Latino family with a baby in a carrier",
-  "a multiracial family with three kids, and a South Asian dad with his toddler",
-  "a Black family with a newborn and a big sister, and a white mom with her son in a wheelchair",
-  "two dads with their Latina daughter, and a Korean-American mom with her preschooler",
+  "a Black mom and dad with their two kids",
+  "a Latino dad and his daughter",
+  "an East Asian family with a toddler",
+  "a white mom with her two kids",
+  "a South Asian family with a preschooler and a baby",
+  "a Middle Eastern mom in a hijab and her son",
+  "a multiracial family with three kids",
+  "a grandmother and her grandkids",
+  "two dads with their young daughter",
+  "a Korean-American mom and her preschooler",
 ];
 const NAMES_PEOPLE = /\b(black|white|latin[oa]|latinx|hispanic|asian|korean|chinese|japanese|vietnamese|filipin[oa]|indian|south asian|middle eastern|arab|hijab|multiracial|biracial|indigenous|caucasian)\b/i;
 const pick = (list, id) => list[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % list.length];
@@ -70,7 +70,7 @@ function scene(x) {
 function prompt(x) {
   const s = scene(x);
   const cast = x.posts ? "" : NAMES_PEOPLE.test(s) ? "Show the people exactly as described." : `The people: ${pick(CASTS, x.id)}.`;
-  return `${pick(LOOKS, x.id)} ${s} ${cast} ${JOY} ${RULES}`;
+  return `${pick(LOOKS, x.id)} ${s} ${cast} ${MOOD} ${RULES}`;
 }
 
 // Blog posts get a cover only when they have an imagePrompt (articles); quick reads stay text-only.
@@ -99,7 +99,7 @@ if (!DRY) console.log(`Using ${MODEL}.`);
 let made = 0;
 let failed = 0;
 for (const x of todo.slice(0, MAX)) {
-  const text = data.posts.includes(x) ? `${LOOKS[0]} ${scene(x)} ${JOY} ${RULES}` : prompt(x);
+  const text = data.posts.includes(x) ? `${LOOKS[0]} ${scene(x)} ${MOOD} ${RULES}` : prompt(x);
   if (DRY) {
     console.log(`\n${x.id}\n  ${text}`);
     continue;
