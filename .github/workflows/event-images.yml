@@ -6,6 +6,11 @@ name: Event images
 
 on:
   workflow_dispatch:
+    inputs:
+      redo:
+        description: "Also remake the existing AI illustrations for upcoming events and weekly programs"
+        type: boolean
+        default: false
   workflow_call:
     outputs:
       changed:
@@ -34,6 +39,7 @@ jobs:
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
           OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
           MAX_IMAGES: ${{ vars.MAX_IMAGES }}
+          REDO: ${{ inputs.redo && '1' || '' }}
         run: node scripts/event-images.mjs
 
       - name: Make small copies for phones
