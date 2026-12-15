@@ -1,217 +1,46 @@
 {
   "date": "2026-12-14",
-  "subject": "Santa photos, holiday lights and a cocoa movie night",
-  "preheader": "Easy holiday outings close to home before winter break.",
+  "subject": "Twinkle lights by bike and a Nutcracker day for little ones",
+  "preheader": "Two magical holiday outings as winter break begins.",
   "intro": [
-    "Winter break starts Dec 21 for SBISD, so this is the stretch to squeeze in the easy holiday stuff close to home. Santa photos at Memorial City run through Dec 24 (reserve a slot online), and the free holiday lights on Memorial Park's Eastern Glades are up through Jan 4.",
-    "One to put on the calendar: Friday, Dec 18 is hot cocoa and a holiday movie at the Spring Branch Memorial library, 4 to 5:45 pm, pajamas welcome. I couldn't find any other local weekend events for Dec 19-20 yet, so the library's baby and toddler storytimes and the Monday Tyke Hikes at the Arboretum are good fallbacks."
+    "The countdown is on! With winter break almost here, this week is about soaking up the holiday magic together. Bundle the kids into bike seats and trailers for a free, slow-rolling ride past the Heights' famous holiday lights on Friday, then kick off break on Monday with a whole Nutcracker day at the Children's Museum: dancers, storytime and paint-your-own nutcrackers. Hot cocoa optional, memories guaranteed."
   ],
   "sections": [
     {
-      "heading": "Story of the week",
-      "items": [
-        {
-          "title": "Memorial Park's new Camp Logan Playground is under construction",
-          "when": "CultureMap Houston",
-          "where": "",
-          "ages": "",
-          "cost": "",
-          "description": "Part of the 100-acre Memorial Groves project, the new playground will have giant helmets, army crates and even a huge loaf of bread to climb, inspired by the park's WWI history. A visitor center, restrooms and trails are coming too. Completion is targeted for late 2027.",
-          "paragraphs": [
-            "Part of the 100-acre Memorial Groves project, the new playground will have giant helmets, army crates and even a huge loaf of bread to climb, inspired by the park's WWI history. A visitor center, restrooms and trails are coming too. Completion is targeted for late 2027."
-          ],
-          "url": "https://springbranchlittles.com/news/#2026-10-24-memorial-groves-playground",
-          "feature": true,
-          "image": null,
-          "moreLinks": []
-        }
-      ]
-    },
-    {
-      "heading": "This week",
+      "heading": "This week's holiday picks",
       "items": [
         {
           "image": {
-            "src": "https://springbranchlittles.com/img/events/2026-11-06-memorial-city-photos-with-santa-800.jpg",
-            "alt": "Illustration: A smiling toddler and a preschooler sit next to a friendly Santa in a decorated mall holiday set, a parent behind the camera laughing"
+            "src": "https://springbranchlittles.com/img/events/2026-12-18-heights-holiday-lights-bike-ride-800.jpg",
+            "alt": "Illustration: A cheerful family bike ride at dusk down a Houston Heights street lined with old bungalows glowing with holiday lights: a white dad towing a toddler in a bike trailer, a mom and a 7-year-old on bikes with twinkle lights wrapped on the handlebars, other families riding behind"
           },
-          "title": "Photos with Santa at Memorial City",
-          "when": "Dec 14 – Dec 24 · See listing for times",
-          "where": "Memorial City Mall, 303 Memorial City Way",
-          "ages": "Babies, Toddlers, Preschool, Elementary",
-          "cost": "Paid",
-          "description": "Santa photos at the mall through Dec 24. Hours run longer as Christmas gets closer (Dec 13-18: Mon-Thu 10 am-8 pm, Fri-Sat 10 am-9 pm, Sun 11 am-7 pm). Reserve a slot online; the page lists no price.",
-          "url": "https://springbranchlittles.com/events/2026-11-06-memorial-city-photos-with-santa/",
+          "title": "Heights Holiday Lights Family Bike Ride",
+          "when": "Fri, Dec 18 · 5 pm",
+          "where": "Norhill Esplanade, 1099 Bayland Ave, Houston Heights",
+          "ages": "Toddlers, Preschool, Elementary",
+          "cost": "Free",
+          "description": "BikeHouston's 4th annual family ride past the Heights holiday lights: festivities with hot chocolate and cookies at 5 pm, then a slow, family-paced ride of about 20 minutes at 6 pm. Free and all ages; little ones can ride in a bike seat or trailer.",
+          "url": "https://springbranchlittles.com/events/2026-12-18-heights-holiday-lights-bike-ride/",
           "tentative": false
         },
         {
           "image": {
-            "src": "https://springbranchlittles.com/img/events/2026-12-05-memorial-park-holiday-lights-800.jpg",
-            "alt": "Illustration: A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder"
+            "src": "https://springbranchlittles.com/img/events/2026-12-21-cmh-nutcracker-800.jpg",
+            "alt": "Illustration: Young children sitting on the floor of a bright museum auditorium, watching wide-eyed as a ballet dancer dressed as the Sugar Plum Fairy twirls on a small stage with a toy nutcracker prop, families of different backgrounds, festive and magical"
           },
-          "title": "Holiday Lights at Memorial Park",
-          "when": "Dec 14 – Jan 4 · See listing for times",
-          "where": "Memorial Park, Clay Family Eastern Glades, 7575 N Picnic Ln",
-          "ages": "Babies, Toddlers, Preschool, Elementary",
-          "cost": "Free",
-          "description": "A holiday light display on the Eastern Glades with a tree for family photos, up through Jan 4. The page lists no nightly hours or price; bundle up and check the park's hours.",
-          "url": "https://springbranchlittles.com/events/2026-12-05-memorial-park-holiday-lights/",
+          "title": "The Nutcracker! at the Children's Museum",
+          "when": "Mon, Dec 21 · 9 am–5 pm",
+          "where": "Children's Museum Houston, 1500 Binz St",
+          "ages": "Toddlers, Preschool, Elementary",
+          "cost": "Included with museum admission",
+          "description": "A Nutcracker day for all ages: Intempo Dance Ensemble performs excerpts at 12:30 and 2:30 pm, Nutcracker storytime at 11 am and 1 pm, plus paint-your-own nutcrackers, paper snowflakes and other holiday crafts all day.",
+          "url": "https://springbranchlittles.com/events/2026-12-21-cmh-nutcracker/",
           "tentative": false
-        },
-        {
-          "image": {
-            "src": "https://springbranchlittles.com/img/events/2026-12-18-sbm-library-hot-cocoa-movie-800.jpg",
-            "alt": "Illustration: Kids in festive pajamas and Santa hats sit on beanbags in a library meeting room, holding mugs of cocoa and watching a movie on a screen"
-          },
-          "title": "Hot Cocoa & a Movie",
-          "when": "Fri, Dec 18 · 4 pm–5:45 pm",
-          "where": "Spring Branch Memorial Library",
-          "ages": "Preschool, Elementary",
-          "cost": "Free",
-          "description": "Cozy up with hot cocoa and a holiday movie at the library. Festive gear is encouraged, pajamas included. The listing is tagged family, kids and tweens and doesn't name the movie.",
-          "url": "https://springbranchlittles.com/events/2026-12-18-sbm-library-hot-cocoa-movie/",
-          "tentative": false
-        }
-      ]
-    },
-    {
-      "heading": "Every week",
-      "items": [
-        {
-          "image": null,
-          "title": "Tyke Hike at Arrowwood Pond",
-          "when": "Select Mondays: Dec 14 and 21, Jan 11, 18 and 25, Feb 1, 8 and 22, Mar 1 and 15 · 9:30 am–10:15 am",
-          "where": "Houston Arboretum & Nature Center",
-          "ages": "Toddlers, Preschool",
-          "cost": "$7 per child (members free)",
-          "description": "A naturalist leads a story, a simple nature activity and a stroller-friendly trail hike for ages 18 months to 4 with a grown-up. Two sessions, 9:30 and 10:30 am.",
-          "url": "https://springbranchlittles.com/events/weekly/arboretum-tyke-hikes/",
-          "tentative": false,
-          "weekly": true
-        },
-        {
-          "image": null,
-          "title": "Stories & Crafts in the Cabin",
-          "when": "Selected Mondays, September–May · 10:30 am–11:30 am",
-          "where": "Edith L. Moore Nature Sanctuary",
-          "ages": "Preschool",
-          "cost": "About $10–12 per child",
-          "description": "A nature story and craft in the sanctuary's log cabin for ages 3–5 with an adult. Siblings with a supervising adult come free.",
-          "url": "https://springbranchlittles.com/events/weekly/edith-moore-stories-crafts/",
-          "tentative": false,
-          "weekly": true
-        },
-        {
-          "image": null,
-          "title": "Baby Bouncers playtime",
-          "when": "Wednesdays · 10:15 am",
-          "where": "Spring Branch Memorial Library",
-          "ages": "Babies, Toddlers",
-          "cost": "Free",
-          "description": "Bouncy songs, rhymes and playtime for crawlers and babies taking their first steps. Two sessions, 10:15 and 11:15.",
-          "url": "https://springbranchlittles.com/events/weekly/sbm-baby-bouncers/",
-          "tentative": false,
-          "weekly": true
-        },
-        {
-          "image": null,
-          "title": "Toddler storytime",
-          "when": "Wednesdays · 10:30 am–11:30 am",
-          "where": "Ring Neighborhood Library",
-          "ages": "Toddlers",
-          "cost": "Free",
-          "description": "Books, songs and movement for ages 18–36 months with a caregiver.",
-          "url": "https://springbranchlittles.com/events/weekly/ring-toddler-storytime/",
-          "tentative": false,
-          "weekly": true
-        },
-        {
-          "image": null,
-          "title": "Tiny Tykes storytime",
-          "when": "Thursdays · 10:15 am",
-          "where": "Spring Branch Memorial Library",
-          "ages": "Toddlers",
-          "cost": "Free",
-          "description": "Interactive storytime for new walkers and their grown-ups: stories, songs and finger plays. Two sessions, 10:15 and 11:15. Some weeks it's outside in the Reading Garden.",
-          "url": "https://springbranchlittles.com/events/weekly/sbm-tiny-tykes/",
-          "tentative": false,
-          "weekly": true
-        }
-      ]
-    },
-    {
-      "heading": "Where to eat this week",
-      "items": [
-        {
-          "title": "Mia's Table – Memorial City",
-          "when": "Memorial City · $$ · Kids' menu, Play area",
-          "where": "",
-          "description": "A family-friendly American kitchen made with parents in mind: kids' meals, grown-up food you'll actually want, and a play area local parents rave about.",
-          "url": "https://www.miastable.com/",
-          "deal": true
-        },
-        {
-          "title": "Blue Agave Cantina",
-          "when": "Energy Corridor · $$ · Play area, Patio",
-          "where": "",
-          "description": "Tex-Mex near Terry Hershey Park with a patio playground. Pair it with an afternoon on the trails.",
-          "url": "https://www.google.com/maps/search/?api=1&query=Blue+Agave+Cantina+14555+Grisby+Rd+Houston+TX",
-          "deal": true
-        },
-        {
-          "title": "The Decoy",
-          "when": "Spring Branch · $$ · Patio, Lawn to run",
-          "where": "",
-          "description": "A family- and pet-friendly sand volleyball spot with three courts, cornhole and yard games. Best for an easy early dinner while kids play in the sand.",
-          "url": "https://www.google.com/maps/search/?api=1&query=The+Decoy+Witte+Rd+Houston+TX",
-          "deal": true
-        }
-      ]
-    },
-    {
-      "heading": "From the blog",
-      "items": [
-        {
-          "image": {
-            "src": "https://springbranchlittles.com/img/blog/christmas-morning-toddler-preschooler-800.jpg",
-            "alt": "Illustration: A warm, realistic, candid photo in a cozy Houston living room on Christmas morning, landscape"
-          },
-          "title": "Your toddler will play with the box all morning. That's a great Christmas.",
-          "when": "4-minute article",
-          "where": "",
-          "description": "Little kids can't open 20 gifts in a row, and they don't need to. A realistic, research-backed plan for Christmas morning with a toddler or preschooler, naps and safety included.",
-          "url": "https://springbranchlittles.com/blog/christmas-morning-toddler-preschooler/",
-          "news": true
-        },
-        {
-          "image": {
-            "src": "https://springbranchlittles.com/img/blog/holiday-sugar-hyper-kids-myth-800.jpg",
-            "alt": "Illustration: A warm, realistic, candid photo at a kitchen counter in a Houston home on a December afternoon, landscape"
-          },
-          "title": "Sugar doesn't make kids hyper. The holiday party does.",
-          "when": "4-minute article",
-          "where": "",
-          "description": "Blinded studies keep finding that sugar doesn't change kids' behavior. Here's what's really behind the cookie-fueled chaos, and a calm way to handle holiday treats.",
-          "url": "https://springbranchlittles.com/blog/holiday-sugar-hyper-kids-myth/",
-          "news": true
-        }
-      ]
-    },
-    {
-      "heading": "Mark your calendar",
-      "items": [
-        {
-          "title": "SBISD winter break",
-          "when": "Dec 21 – Jan 4 · No school",
-          "where": "",
-          "description": "Two weeks off school. We'll round up winter break camps and indoor ideas in December.",
-          "url": "https://www.springbranchisd.com/events/",
-          "deal": true
         }
       ]
     }
   ],
   "buttondownId": "em_132dekfvg99v49tk1z9hn5myqq",
   "status": "draft",
-  "sentAt": "2026-12-14T03:47:48.329Z"
+  "sentAt": "2026-12-15T00:55:02.451Z"
 }
