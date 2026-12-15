@@ -1,6 +1,6 @@
 # Link check: newsletter for 2026-12-14
 
-22 links and images checked: **21 OK**, **0 broken**, 1 that block automated checks.
+22 links and images checked: **22 OK**, **0 broken**, 0 that block automated checks.
 
 | Result | Status | What | Link |
 |---|---|---|---|
@@ -14,13 +14,13 @@
 | OK | 200 | link in the email | https://springbranchlittles.com/join/?source=forward |
 | OK | 200 | link in the email | https://springbranchlittles.com/events/?source=newsletter |
 | OK | 200 | link in the email | https://springbranchlittles.com/eats/?source=newsletter |
-| BLOCKS ROBOTS (open it yourself) | 429 | link in the email | https://instagram.com/springbranchlittles |
+| OK | 200 | link in the email | https://instagram.com/springbranchlittles |
 | OK | 200 | image in the email | https://springbranchlittles.com/img/logo-sm.png |
-| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-11-06-memorial-city-photos-with-santa-800.jpg |
-| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-05-memorial-park-holiday-lights-800.jpg |
-| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-zoo-lights-800.jpg |
-| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-18-heights-holiday-lights-bike-ride-800.jpg |
-| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-21-cmh-nutcracker-800.jpg |
+| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-11-06-memorial-city-photos-with-santa-mxnzy6iv-800.jpg |
+| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-05-memorial-park-holiday-lights-mxnzyby9-800.jpg |
+| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-zoo-lights-mxnzyr8q-800.jpg |
+| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-18-heights-holiday-lights-bike-ride-mxnzyhp4-800.jpg |
+| OK | 200 | image in the email | https://springbranchlittles.com/img/events/2026-12-21-cmh-nutcracker-mxnzymwo-800.jpg |
 | OK | 200 | organizer page for Photos with Santa at Memorial City | https://www.memorialcity.com/holidays |
 | OK | 200 | organizer page for Holiday Lights at Memorial Park | https://www.memorialparkconservancy.org/event/holiday-lights-at-memorial-park/ |
 | OK | 200 | organizer page for Zoo Lights at the Houston Zoo | https://www.houstonzoo.org/events/zoolights/ |
