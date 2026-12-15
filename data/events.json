@@ -270,6 +270,9 @@
     "sources": [
       "https://www.houstonzoo.org/events/zoolights/"
     ],
-    "imagePrompt": "A family with a toddler on dad's shoulders and a preschooler holding mom's hand, walking under glowing animal-shaped lanterns and trees wrapped in twinkling holiday lights at a zoo at night, faces lit with wonder, gentle fake snow falling. Magical and warm."
+    "imagePrompt": "A family with a toddler on dad's shoulders and a preschooler holding mom's hand, walking under glowing animal-shaped lanterns and trees wrapped in twinkling holiday lights at a zoo at night, faces lit with wonder, gentle fake snow falling. Magical and warm.",
+    "image": "/img/events/2026-zoo-lights.jpg",
+    "imageAlt": "Illustration: A family with a toddler on dad's shoulders and a preschooler holding mom's hand, walking under glowing animal-shaped lanterns and trees wrapped in twinkling holiday lights at a zoo at night, faces lit with wonder, gentle fake snow falling",
+    "imageCredit": "AI illustration"
   }
 ]
