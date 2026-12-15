@@ -240,5 +240,36 @@
     "image": "/img/events/2026-12-21-cmh-nutcracker.jpg",
     "imageAlt": "Illustration: Young children sitting on the floor of a bright museum auditorium, watching wide-eyed as a ballet dancer dressed as the Sugar Plum Fairy twirls on a small stage with a toy nutcracker prop, families of different backgrounds, festive and magical",
     "imageCredit": "AI illustration"
+  },
+  {
+    "kind": "event",
+    "endDate": "2027-01-03",
+    "startTime": "17:30",
+    "endTime": "22:30",
+    "placeId": null,
+    "location": "Houston Zoo, 6200 Hermann Park Dr",
+    "free": false,
+    "cost": "Tickets required (buy online)",
+    "indoor": false,
+    "registration": "Buy timed tickets online. Last entry 9:30 pm; closed Dec 9 and Christmas Eve.",
+    "status": "confirmed",
+    "featured": true,
+    "area": "houston",
+    "lastVerified": "2026-12-14",
+    "id": "2026-zoo-lights",
+    "title": "Zoo Lights at the Houston Zoo",
+    "date": "2026-11-19",
+    "ages": [
+      "baby",
+      "toddler",
+      "preschool",
+      "elementary"
+    ],
+    "description": "The zoo glows with animal lanterns, light-wrapped oaks, Candy Cane Lane, s'mores stations and nightly \"snow\" in the Frosted Forest. Santa's Workshop is open through Dec 23. 5:30–10:30 pm nightly, last entry 9:30; closed Dec 9 and Dec 24.",
+    "url": "https://www.houstonzoo.org/events/zoolights/",
+    "sources": [
+      "https://www.houstonzoo.org/events/zoolights/"
+    ],
+    "imagePrompt": "A family with a toddler on dad's shoulders and a preschooler holding mom's hand, walking under glowing animal-shaped lanterns and trees wrapped in twinkling holiday lights at a zoo at night, faces lit with wonder, gentle fake snow falling. Magical and warm."
   }
 ]
