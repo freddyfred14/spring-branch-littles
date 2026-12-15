@@ -174,5 +174,65 @@
     "image": "/img/events/2026-12-05-memorial-park-holiday-lights.jpg",
     "imageAlt": "Illustration: A family in winter coats walking on a park lawn at night past glowing strings of holiday lights and a lit tree, a toddler on dad's shoulders pointing up in wonder",
     "imageCredit": "AI illustration"
+  },
+  {
+    "kind": "event",
+    "endDate": null,
+    "startTime": "17:00",
+    "endTime": null,
+    "placeId": null,
+    "location": "Norhill Esplanade, 1099 Bayland Ave, Houston Heights",
+    "free": true,
+    "cost": null,
+    "indoor": false,
+    "registration": "Free; registering online is encouraged, and the first 50 riders to register get free bike lights.",
+    "status": "confirmed",
+    "featured": true,
+    "area": "houston",
+    "lastVerified": "2026-12-14",
+    "id": "2026-12-18-heights-holiday-lights-bike-ride",
+    "title": "Heights Holiday Lights Family Bike Ride",
+    "date": "2026-12-18",
+    "ages": [
+      "toddler",
+      "preschool",
+      "elementary"
+    ],
+    "description": "BikeHouston's 4th annual family ride past the Heights holiday lights: festivities with hot chocolate and cookies at 5 pm, then a slow, family-paced ride of about 20 minutes at 6 pm. Free and all ages; little ones can ride in a bike seat or trailer.",
+    "url": "https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/",
+    "sources": [
+      "https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/"
+    ],
+    "imagePrompt": "A cheerful family bike ride at dusk down a Houston Heights street lined with old bungalows glowing with holiday lights: a white dad towing a toddler in a bike trailer, a mom and a 7-year-old on bikes with twinkle lights wrapped on the handlebars, other families riding behind. Warm, festive and safe-looking, everyone in helmets."
+  },
+  {
+    "kind": "event",
+    "endDate": null,
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "placeId": null,
+    "location": "Children's Museum Houston, 1500 Binz St",
+    "free": false,
+    "cost": "Included with museum admission",
+    "indoor": true,
+    "registration": "Buy museum tickets ahead. The Design Your Own Nutcracker workshop (ages 3+) opens sign-ups an hour before each session.",
+    "status": "confirmed",
+    "featured": false,
+    "area": "houston",
+    "lastVerified": "2026-12-14",
+    "id": "2026-12-21-cmh-nutcracker",
+    "title": "The Nutcracker! at the Children's Museum",
+    "date": "2026-12-21",
+    "ages": [
+      "toddler",
+      "preschool",
+      "elementary"
+    ],
+    "description": "A Nutcracker day for all ages: Intempo Dance Ensemble performs excerpts at 12:30 and 2:30 pm, Nutcracker storytime at 11 am and 1 pm, plus paint-your-own nutcrackers, paper snowflakes and other holiday crafts all day.",
+    "url": "https://www.cmhouston.org/events/nutcracker",
+    "sources": [
+      "https://www.cmhouston.org/events/nutcracker"
+    ],
+    "imagePrompt": "Young children sitting on the floor of a bright museum auditorium, watching wide-eyed as a ballet dancer dressed as the Sugar Plum Fairy twirls on a small stage with a toy nutcracker prop, families of different backgrounds, festive and magical."
   }
 ]

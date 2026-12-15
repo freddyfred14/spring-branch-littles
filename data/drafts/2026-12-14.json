@@ -1,14 +1,12 @@
 {
-  "subject": "Santa photos, holiday lights and a cocoa movie night",
-  "preheader": "Easy holiday outings close to home before winter break.",
+  "subject": "Twinkle lights by bike and a Nutcracker day for little ones",
+  "preheader": "Two magical holiday outings as winter break begins.",
   "intro": [
-    "Winter break starts Dec 21 for SBISD, so this is the stretch to squeeze in the easy holiday stuff close to home. Santa photos at Memorial City run through Dec 24 (reserve a slot online), and the free holiday lights on Memorial Park's Eastern Glades are up through Jan 4.",
-    "One to put on the calendar: Friday, Dec 18 is hot cocoa and a holiday movie at the Spring Branch Memorial library, 4 to 5:45 pm, pajamas welcome. I couldn't find any other local weekend events for Dec 19-20 yet, so the library's baby and toddler storytimes and the Monday Tyke Hikes at the Arboretum are good fallbacks."
+    "The countdown is on! With winter break almost here, this week is about soaking up the holiday magic together. Bundle the kids into bike seats and trailers for a free, slow-rolling ride past the Heights' famous holiday lights on Friday, then kick off break on Monday with a whole Nutcracker day at the Children's Museum: dancers, storytime and paint-your-own nutcrackers. Hot cocoa optional, memories guaranteed."
   ],
   "picks": [
-    "2026-11-06-memorial-city-photos-with-santa",
-    "2026-12-05-memorial-park-holiday-lights",
-    "2026-12-18-sbm-library-hot-cocoa-movie"
+    "2026-12-18-heights-holiday-lights-bike-ride",
+    "2026-12-21-cmh-nutcracker"
   ],
   "restaurants": [
     "mias-table-memorial-city",
@@ -19,6 +17,13 @@
     "christmas-morning-toddler-preschooler",
     "holiday-sugar-hyper-kids-myth"
   ],
-  "picksHeading": "This week",
-  "allowShort": true
+  "picksHeading": "This week's holiday picks",
+  "allowShort": true,
+  "hide": [
+    "story",
+    "weekly",
+    "eats",
+    "posts",
+    "calendar"
+  ]
 }

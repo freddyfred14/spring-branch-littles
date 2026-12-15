@@ -62,8 +62,12 @@ function score(data, e, date) {
 // two weeks. Spring Branch & Memorial only (Surrounding Houston stays on the site), at most 6, at most 2 at the same place.
 export function topPicks(data, date, draft = {}) {
   const end = addDays(date, 13);
+  // Hand-picked events can come from anywhere; the automatic picks stay in Spring Branch & Memorial.
+  if (draft.picks?.length) {
+    const any = eventsBetween(data.events.filter((e) => e.kind === "event"), date, end);
+    return draft.picks.map((id) => any.find((e) => e.id === id)).filter(Boolean);
+  }
   const upcoming = eventsBetween(data.events.filter((e) => e.kind === "event" && areaOf(data, e) === "local"), date, end);
-  if (draft.picks?.length) return draft.picks.map((id) => upcoming.find((e) => e.id === id)).filter(Boolean);
   const chosen = [];
   const perPlace = {};
   for (const e of [...upcoming].sort((a, b) => score(data, b, date) - score(data, a, date) || a.date.localeCompare(b.date))) {
