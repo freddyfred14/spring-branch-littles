@@ -2,6 +2,14 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-16 · Wednesday run
+
+- **Removed:** Polar Palooza Polar Express day (Dec 12) and Sensory Santa at Memorial City (Dec 13), both over.
+- **Confirmed today:** HCPL Spring Branch Memorial calendar (Hot Cocoa & a Movie Dec 18, ages 4-7, 4-5:45 pm; Tiny Tykes Dec 17 at 10:15 and 11:15 am). Everything else through January is tween, teen or adult, so nothing to add. Memorial City holidays page: Photos with Santa is still listed, but the page shows no new dates beyond Pet Days on Mondays through Dec 21.
+- **Not confirmed:** Baby Bouncers (today's session had already passed on the calendar, so `lastVerified` is unchanged). Zoo Lights, Nutcracker at CMH and the Heights bike ride were verified Dec 14 and not rechecked.
+- **Couldn't do:** Eventbrite and Partiful ZIP searches, HPL/Ring and Hillendahl calendars, SBISD (blocks robots), deals/restaurant/place re-verification, new news items, link-report fixes (remaining rows are robot blocks or generic search links). The local calendar is well below the 8-12 target and the Dec 19-20 weekend has nothing local.
+- **Newsletter:** not a Sunday, so no draft.
+
 ## 2026-12-13 · Sunday run
 
 - **Removed:** Neighborhood Nights (Dec 4), Deck the Hall (Dec 5), Homemade Holidays (Dec 5), Snow Slime (Dec 7) and the Nutcracker class (Dec 9), all over.
