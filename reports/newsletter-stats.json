@@ -1,8 +1,20 @@
 {
-  "pulledAt": "2026-12-11T05:56:02.736Z",
-  "subscribers": 119,
+  "pulledAt": "2026-12-16T05:59:02.705Z",
+  "subscribers": 120,
   "unconfirmed": 2,
   "issues": [
+    {
+      "date": "2026-12-15",
+      "subject": "5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more",
+      "recipients": 120,
+      "delivered": 120,
+      "opens": 77,
+      "clicks": 7,
+      "unsubscribes": 0,
+      "complaints": 0,
+      "openRate": "64.2%",
+      "clickRate": "5.8%"
+    },
     {
       "date": "2026-12-08",
       "subject": "Santa photos, holiday lights and Nutcracker music this week",
@@ -21,11 +33,11 @@
       "recipients": 115,
       "delivered": 114,
       "opens": 76,
-      "clicks": 10,
+      "clicks": 11,
       "unsubscribes": 0,
       "complaints": 0,
       "openRate": "66.7%",
-      "clickRate": "8.8%"
+      "clickRate": "9.6%"
     },
     {
       "date": "2026-11-24",
@@ -50,18 +62,6 @@
       "complaints": 0,
       "openRate": "72.4%",
       "clickRate": "9.5%"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Tyke Hikes, leaf sunprints and Santa at CityCentre",
-      "recipients": 116,
-      "delivered": 115,
-      "opens": 70,
-      "clicks": 18,
-      "unsubscribes": 0,
-      "complaints": 0,
-      "openRate": "60.9%",
-      "clickRate": "15.7%"
     }
   ]
 }
