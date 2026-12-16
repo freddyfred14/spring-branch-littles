@@ -2,16 +2,18 @@
   {
     "id": "winter-break-kids-spring-branch-memorial-2026",
     "title": "Winter break with kids in Spring Branch & Memorial (2026)",
-    "description": "Free and cheap things to do with little kids over SBISD's winter break, Dec 21–Jan 4: holiday lights, Santa, free indoor play, parks and kids-eat-free nights.",
+    "description": "Things to do with little kids over SBISD's winter break, Dec 21–Jan 4: a Nutcracker day, Zoo Lights, Memorial Park's free lights, Santa and free indoor play.",
     "intro": [
       "Spring Branch ISD is out for two full weeks, Monday Dec 21 through Monday Jan 4, and with babies and toddlers at home too, that's a lot of days to fill. The trick is a loose rhythm: one outing in the morning, something easy at home in the afternoon, and a few anchors planned before the break starts.",
-      "The first few days still feel like the holidays. Santa is at Memorial City Mall through Christmas Eve (reserve a photo slot online), the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and the Houston Arboretum's toddler Tyke Hike runs on Monday Dec 21. If you don't mind the drive into town, Children's Museum Houston's Polar Palooza winter festival runs through Jan 4 (tickets required).",
-      "After Christmas, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before. We'll add winter-break events here as they're announced."
+      "The first day of the break is a good one. On Monday Dec 21 the Houston Arboretum's toddler Tyke Hike runs in the morning, and Children's Museum Houston holds a Nutcracker day: storytimes at 11 am and 1 pm, short dance performances at 12:30 and 2:30 pm, and holiday crafts all day (included with museum admission). Santa is at Memorial City Mall through Christmas Eve (reserve a photo slot online).",
+      "For evenings, the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly through Jan 3 with timed tickets (closed Christmas Eve). After Christmas, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before."
     ],
     "items": [
       "event:2026-sbisd-winter-break",
       "event:2026-11-06-memorial-city-photos-with-santa",
       "event:2026-12-05-memorial-park-holiday-lights",
+      "event:2026-12-21-cmh-nutcracker",
+      "event:2026-zoo-lights",
       "weekly:arboretum-tyke-hikes",
       "place:frolics-castle",
       "place:christ-the-king-play",
@@ -32,10 +34,12 @@
       "Libraries usually close or shorten hours around Christmas and New Year's, and storytimes often pause over the break. Check the branch calendar before you go.",
       "Save the indoor spots for cold or rainy days, and go right at opening: on the first wet morning of the break, everyone has the same idea.",
       "Frolic's Castle requires socks, and it gets busier once school is out. Weekday mornings are still the quietest.",
+      "Zoo Lights sells timed tickets online and is closed Dec 24. With little ones, book the earliest entry (it opens at 5:30 pm) and bring a stroller for the walk back.",
+      "The museum's Nutcracker day is busy on the first Monday of the break. Arrive at opening and buy tickets ahead; the paint-your-own nutcracker workshop (ages 3+) opens sign-ups an hour before each session.",
       "The Memorial Park lights listing doesn't give nightly hours. Go early in the evening with little ones, bundle up, and check the park's site first.",
       "Kids-eat-free nights can change over the holidays. Call the restaurant before you go."
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-16",
     "expires": "2027-01-05"
   },
   {
@@ -107,18 +111,18 @@
   {
     "id": "holiday-events-santa-kids-spring-branch-memorial-2026",
     "title": "Holiday events & free Santa photos with kids near Spring Branch & Memorial (2026)",
-    "description": "Santa photos (including a quiet sensory Santa), Memorial Park's holiday lights, a Polar Express day and a cocoa movie night near Spring Branch, Dec 12–24.",
+    "description": "Santa photos to Dec 24, Memorial Park's free holiday lights, Zoo Lights, a family lights bike ride and a free cocoa movie night near Spring Branch, Dec 16–24.",
     "intro": [
-      "December is the best month of the year for free kids' events around Spring Branch and Memorial, and most of them land before SBISD's winter break starts on Dec 21. Here's what's still ahead, with the dates in one place so you can plan around naps and school pickups.",
-      "This weekend, Children's Museum Houston has a Polar Express day on Sat Dec 12 during its Polar Palooza winter festival (tickets required), and on Sun Dec 13 Memorial City Mall runs a quieter Sensory Santa from 9 to 10 am, before the mall gets busy. Regular Santa photos at Memorial City continue through Dec 24 (reserve a slot online), and the free holiday lights on Memorial Park's Eastern Glades are up through Jan 4.",
-      "On Fri Dec 18, the last school day before the break, Spring Branch Memorial Library hosts free hot cocoa and a holiday movie, pajamas encouraged. For quieter mornings, the free weekly baby and toddler storytimes keep running. Planning the two weeks off? See our winter-break guide."
+      "December is the best month of the year for kids' events around Spring Branch and Memorial, and the last few land right before SBISD's winter break starts on Dec 21. Here's what's still ahead, with the dates in one place so you can plan around naps and school pickups.",
+      "On Fri Dec 18, the last school day before the break, there are two easy plans. Spring Branch Memorial Library hosts free hot cocoa and a holiday movie at 4 pm (pajamas encouraged), and in the Heights, BikeHouston's free family bike ride gathers at 5 pm for hot chocolate and cookies, then rolls past the holiday lights at 6 pm at a slow, family pace (little ones can ride in a bike seat or trailer).",
+      "Santa photos at Memorial City continue through Dec 24 (reserve a slot online), the free holiday lights on Memorial Park's Eastern Glades are up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly with timed tickets (closed Christmas Eve). For quieter mornings, the free weekly baby and toddler storytimes keep running. Planning the two weeks off? See our winter-break guide."
     ],
     "items": [
       "event:2026-11-06-memorial-city-photos-with-santa",
-      "event:2026-12-13-memorial-city-sensory-santa",
       "event:2026-12-05-memorial-park-holiday-lights",
-      "event:2026-12-12-cmh-polar-palooza-polar-express",
       "event:2026-12-18-sbm-library-hot-cocoa-movie",
+      "event:2026-12-18-heights-holiday-lights-bike-ride",
+      "event:2026-zoo-lights",
       "event:2026-sbisd-winter-break",
       "weekly:sbm-baby-bouncers",
       "weekly:sbm-tiny-tykes",
@@ -130,12 +134,12 @@
     ],
     "tips": [
       "Santa photo hours at Memorial City run longer as Christmas gets closer, and slots fill up. Reserve online, and aim for a weekday morning with toddlers.",
-      "Sensory Santa (Sun Dec 13, 9–10 am) is the gentler option for kids who don't love noise and crowds. The listing doesn't show a price, so check the reservation page.",
-      "Polar Palooza needs museum admission tickets, and the museum hasn't posted exact times for the Polar Express day. Check its site before you go; it's an easy indoor plan if the weather turns.",
+      "The Heights bike ride is free, and registering online is encouraged: the first 50 riders to register get free bike lights. Bring a helmet and lights for every rider.",
+      "Zoo Lights needs timed tickets bought online. Book the earliest entry (5:30 pm) with little ones, and note Santa's Workshop there is open only through Dec 23.",
       "The cocoa movie night is listed for families, kids and tweens, so a preschooler in pajamas fits right in.",
       "Toddler not a fan of Santa? Totally normal. A wave from across the room still counts as a holiday photo."
     ],
-    "updated": "2026-12-12",
+    "updated": "2026-12-16",
     "expires": "2026-12-24"
   },
   {
