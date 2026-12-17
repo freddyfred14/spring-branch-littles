@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-16T05:59:02.705Z",
+  "pulledAt": "2026-12-17T17:56:46.441Z",
   "subscribers": 120,
   "unconfirmed": 2,
   "issues": [
@@ -8,11 +8,11 @@
       "subject": "5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more",
       "recipients": 120,
       "delivered": 120,
-      "opens": 77,
+      "opens": 80,
       "clicks": 7,
       "unsubscribes": 0,
       "complaints": 0,
-      "openRate": "64.2%",
+      "openRate": "66.7%",
       "clickRate": "5.8%"
     },
     {
@@ -20,11 +20,11 @@
       "subject": "Santa photos, holiday lights and Nutcracker music this week",
       "recipients": 115,
       "delivered": 115,
-      "opens": 87,
+      "opens": 88,
       "clicks": 10,
       "unsubscribes": 0,
       "complaints": 0,
-      "openRate": "75.7%",
+      "openRate": "76.5%",
       "clickRate": "8.7%"
     },
     {

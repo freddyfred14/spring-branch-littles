@@ -1,11 +1,11 @@
 # Newsletter stats
 
-Pulled 2026-12-16 05:59 UTC. Confirmed subscribers: **120** (plus 2 who haven't confirmed).
+Pulled 2026-12-17 17:56 UTC. Confirmed subscribers: **120** (plus 2 who haven't confirmed).
 
 | Sent | Subject | Delivered | Opens | Open rate | Clicks | Click rate | Unsubscribes |
 |---|---|---|---|---|---|---|---|
-| 2026-12-15 | 5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more | 120 of 120 | 77 | 64.2% | 7 | 5.8% | 0 |
-| 2026-12-08 | Santa photos, holiday lights and Nutcracker music this week | 115 of 115 | 87 | 75.7% | 10 | 8.7% | 0 |
+| 2026-12-15 | 5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more | 120 of 120 | 80 | 66.7% | 7 | 5.8% | 0 |
+| 2026-12-08 | Santa photos, holiday lights and Nutcracker music this week | 115 of 115 | 88 | 76.5% | 10 | 8.7% | 0 |
 | 2026-12-01 | Tomorrow night: Santa and the tree lighting in Spring Valley Village | 114 of 115 | 76 | 66.7% | 11 | 9.6% | 0 |
 | 2026-11-24 | Santa at CityCentre, a free Frozen night and Nutcracker music | 115 of 115 | 80 | 69.6% | 8 | 7% | 0 |
 | 2026-11-16 | Thanksgiving break is coming + a little holiday magic (Santa's number inside) | 116 of 116 | 84 | 72.4% | 11 | 9.5% | 1 |
