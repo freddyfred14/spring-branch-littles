@@ -2,6 +2,10 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-18 · Friday weekend check
+
+- Friday weekend check: confirmed 5, updated 1 (Santa photos hours Dec 19-24), removed 0. No cancellations, sold-out or rain-plan notices found on organizer pages. Couldn't find a current Sat/Sun forecast (search only returned an old Dec 13 outlook: ~30% showers Saturday); Zoo Lights is rain or shine. Not confirmed: Bunny Hive Houston classes (page shows no schedule). Memorial Park lights page lists no hours or cost.
+
 ## 2026-12-16 · Wednesday run
 
 - **Removed:** Polar Palooza Polar Express day (Dec 12) and Sensory Santa at Memorial City (Dec 13), both over.
