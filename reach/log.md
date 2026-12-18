@@ -2,6 +2,14 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-18 · Friday pulse (ran 12 pm CST) · focus: Sunday night, the eve of winter break
+- Metrics: **120 subscribers** (flat since Tue). 7d: **1** (`confirmed` 1; none tagged, so no `fb-winterbreak-1`, `text-winterbreak` or `ig-story-dec18`). The Dec 14 issue finished at **66.7% opens, 5.8% clicks, 0 unsubs**. No new issue was sent (counter still 9). Visits, conversion and IG followers still null. 6 upcoming events, 5 guides. Owner logged nothing (no reply in eight weeks).
+- **Instagram signal resolved:** `ref:l.instagram.com` is gone from the Dec 11–18 window, so the IG signup in the Dec 12 and Dec 16 windows was one person (around Dec 9–10). It's not a weekly trickle. The `confirmed` signup is probably also the same one counted on Tuesday.
+- Checked the weekend: today's cocoa movie (4 pm) and Heights bike ride (5 pm) are still on; Santa at Memorial City 9 am–9 pm Sat–Mon; Zoo Lights nightly from 5:30 (closed Dec 24); Mon Dec 21 brings the CMH Nutcracker day and a 9:30 Tyke Hike. The winter-break guide is still accurate, so I made no guide change.
+- Plan + kit: `plans/2026-12-18.md`, `kits/2026-12-18.md`. **No to-dos.** Optional: §1 post Sun Dec 20, 7–9 pm (`fb-winterbreak-1`, refreshed copy without Friday's events), §2 Sat morning Story (`ig-story-weekend-dec19`), §3 text (`text-winterbreak`).
+- Spotted: today's newsletter draft still has every problem from Tuesday's request (Santa subject a fifth time, the stale SBISD "We'll round up…" line, the Camp Logan story again). Re-requested it for the Dec 20 send, plus leading with Mon Dec 21's Nutcracker day.
+- `npm run check`: passes (24 warnings, all stale or never-verified listings and deals for the research agent).
+
 ## 2026-12-16 · Tuesday full run (ran Wed 12:30 am CST) · focus: last week before winter break (starts Mon Dec 21)
 - Metrics: **120 subscribers** (+1 since Friday, +5 since Dec 8). 7d: **3** (`confirmed` 1, direct 1, `ref:l.instagram.com` 1); none tagged, so no `fb-winterbreak-1`, `text-winterbreak` or `ig-story-weekend-dec12`. **Day-60 base target (118) hit a week early.** Two issues went out this week (counter 7 → 9). Stats are for the Sun Dec 14 holiday-picks issue ("5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more"; the subject finally led with new events): **64.2% opens, 5.8% clicks, 0 unsubs** about 29 h after send. Visits, conversion and IG followers still null. 6 upcoming events, 5 guides. Owner logged nothing (no reply in eight weeks).
 - Scored: no experiment ended. Instagram can't be called yet: the Dec 12 and Dec 16 windows overlap by three days, so the "1 Instagram signup each week" may be one person. E14: still 0 Google signups (bar 1+ by Jan 23). E16: neither issue linked the winter-break guide; re-requested for Dec 20 and noted the Jan 4 threshold will need re-dating.
