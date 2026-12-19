@@ -1,33 +1,29 @@
-# Link check: 8 of 54 need a look
+# Link check: 9 of 50 need a look
 
 | Verdict | Kind | Listing | Status | Page title | Mentions listing | Link (→ redirect) |
 |---|---|---|---|---|---|---|
 | WRONG PAGE? (doesn't mention it) | events | SBISD winter break | 200 | Client Challenge | 0% | https://www.springbranchisd.com/events/ |
 | WRONG PAGE? (doesn't mention it) | recurring | Baby Bouncers playtime | 200 | Events / Harris County Public Library / BiblioCommons | 33% | https://hcpl.bibliocommons.com/v2/events?q=Baby%20Bouncer |
 | WRONG PAGE? (doesn't mention it) | recurring | Toddler storytime | 200 | Houston Public Library - Visit us | 0% | https://calendar.houstonlibrary.org/ |
+| WRONG PAGE? (doesn't mention it) | places | Hillendahl Neighborhood Library | 200 | Houston Public Library - Home - Visit Us at Houston Public Library | 33% | https://houstonlibrary.org/ → https://houstonlibrary.org/home |
 | BROKEN (403) | restaurants | The Union Kitchen – Memorial | 403 |  | 0% | https://www.theunionkitchen.com/ |
 | BROKEN (403) | restaurants | Mia's Table – Memorial City | 403 |  | 0% | https://www.miastable.com/ |
 | BROKEN (403) | deals | Free kids' meal | 403 |  | 0% | https://www.theunionkitchen.com/ |
 | WRONG PAGE? (doesn't mention it) | deals | Free kids' meal | 200 | blackeyedpea.com | 0% | https://www.blackeyedpea.com/ |
 | WRONG PAGE? (doesn't mention it) | news | Greenside, a family-friendly spot with a kids' play structure, is coming to Memorial City | 200 | Client Challenge | 0% | https://www.houstonchronicle.com/business/real-estate/article/retail-mixed-use-new-development-houston-21118226.php |
-| OK | events | Neighborhood Nights: Holiday Edition | 200 | Neighborhood Nights: Holiday Edition, presented by H-E-B - Memorial Park Conservancy | 100% | https://www.memorialparkconservancy.org/event/neighborhood-nights-presented-by-h-e-b-holiday-edition/ |
-| OK | events | Mayor's Deck the Hall tree lighting | 200 | Reliant Presents Deck the Hall | 100% | https://cohips.houstontx.gov/deckthehall/index.html |
-| OK | events | Homemade Holidays wreath and ornament workshop | 200 | Homemade Holidays - Houston Arboretum & Nature Center | 80% | https://houstonarboretum.org/event/homemade-holidays/2026-12-05/1/ |
-| OK | events | Homeschool Hangout: Make Snow Slime | 200 | Homeschool Hangout: Make Snow Slime / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6af366905ea4c386b3ed45dd |
 | OK | events | Hot Cocoa & a Movie | 200 | Hot Cocoa & a Movie / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6aee4c0c938566ae4f57c07e |
-| OK | events | Polar Palooza: Polar Express day | 200 | Polar Palooza 2026 presented by Bank of Texas / Children&#x27;s Museum Houston | 100% | https://www.cmhouston.org/events/polar-palooza |
-| OK | events | Classical Sing Move Play: Music of the Nutcracker | 200 | Rescheduled! Classical Sing Move Play: Music of the Nutcracker / Harris County Public Libr | 100% | https://hcpl.bibliocommons.com/v2/events/6b11dc5fbc2a23003352e2cf |
-| OK | events | Sensory Santa at Memorial City | 200 | 2026 Holiday | 100% | https://www.memorialcity.com/holidays |
 | OK | events | Photos with Santa at Memorial City | 200 | 2026 Holiday | 100% | https://www.memorialcity.com/holidays |
 | OK | events | Holiday Lights at Memorial Park | 200 | Holiday Lights at Memorial Park - Memorial Park Conservancy | 100% | https://www.memorialparkconservancy.org/event/holiday-lights-at-memorial-park/ |
+| OK | events | Heights Holiday Lights Family Bike Ride | 200 | Heights Holiday Lights Family Bike Ride - All up to date 2026 Texas bicycle rides in one l | 100% | https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/ |
+| OK | events | The Nutcracker! at the Children's Museum | 200 | The Nutcracker! / Children&#x27;s Museum Houston | 100% | https://www.cmhouston.org/events/nutcracker |
+| OK | events | Zoo Lights at the Houston Zoo | 200 | Zoo Lights 2026 at Houston Zoo / Houston Holiday Lights | 100% | https://www.houstonzoo.org/events/zoolights/ |
 | OK | recurring | Hatchlings outdoor play for babies | 200 | Hatchlings - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/hatchlings/2026-11-04/ |
 | OK | recurring | Tiny Tykes storytime | 200 | Events / Harris County Public Library / BiblioCommons | 67% | https://hcpl.bibliocommons.com/v2/events?q=Tiny%20Tykes |
 | OK | recurring | Stories & Crafts in the Cabin | 200 | Programs/ Edith Moore / Birds Houston | 100% | https://birdshouston.org/conservation/sanctuaries/edith-moore/programs.html |
 | OK | recurring | Tyke Hike at Arrowwood Pond | 200 | Tyke Hikes - Houston Arboretum & Nature Center | 50% | https://houstonarboretum.org/series/tyke-hikes/ |
 | OK | recurring | Grownup & me classes at The Bunny Hive | 200 | Houston | 100% | https://www.thebunnyhive.com/houston |
 | OK | places | Spring Branch Memorial Library | 200 | Spring Branch Memorial Branch Library / Harris County Public Library | 100% | https://hcpl.net/locations/sm/ |
-| OK (redirects) | places | Ring Neighborhood Library | 200 | Houston Public Library - Home - Visit Us at Houston Public Library | 100% | https://houstonlibrary.org/ → https://houstonlibrary.org/home |
-| OK (redirects) | places | Hillendahl Neighborhood Library | 200 | Houston Public Library - Home - Visit Us at Houston Public Library | 67% | https://houstonlibrary.org/ → https://houstonlibrary.org/home |
+| OK (redirects) | places | Ring Neighborhood Library | 200 | Houston Public Library - Home - Visit Us at Houston Public Library | 67% | https://houstonlibrary.org/ → https://houstonlibrary.org/home |
 | OK (redirects) | places | Haden Park | 200 | Park Sites G - N / City of Houston eGovernment Center | 100% | https://www.houstontx.gov/parks/parksitesG-N.html → https://www.houstontx.gov/parks/parksitesg-n |
 | OK (redirects) | places | Agnes Moffitt Park | 200 | Park Sites G - N / City of Houston eGovernment Center | 100% | https://www.houstontx.gov/parks/parksitesG-N.html → https://www.houstontx.gov/parks/parksitesg-n |
 | OK | places | Freed Park | 200 | Freed Park | 100% | https://cp4.harriscountytx.gov/Explore/Parks/Precinct-4-Parks/freed-park |
