@@ -2,6 +2,14 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-20 · Sunday run
+
+- **Added:** Arbor Day Celebration (Jan 23), Family Owl Prowl (Jan 30, $22 child / $37 members / $52 nonmembers, ages 5+) and Winter Wildlife scavenger hunt (Jan 31), all from houstonarboretum.org pages. Weekly: Ring baby storytime (Mondays, HPL event page). Updated Hatchlings to the spring 2027 dates (registration availability not confirmed), and noted Baby Bouncer and Tiny Tykes have no sessions until Jan 6 and 7. News: library holiday break item; Greenside is story of the week (Camp Logan was last week's).
+- **Confirmed today:** HCPL Spring Branch Memorial calendar, Memorial City holidays page (Santa photos through Dec 24), Memorial Park calendar (lights through Jan 4), Arboretum Tyke Hikes (Dec 21 and January dates). Left Dec 18 events for next run's cleanup.
+- **Newsletter:** wrote `drafts/2026-12-21.json` with only 2 local picks; nothing else local is confirmable before Jan 4. Memorial City ice rink closed Dec 14.
+- **Couldn't do:** Eventbrite/Partiful ZIP searches, Hillendahl and the rest of the HPL calendar, SBISD winter break page (blocks robots), deal/restaurant re-verification, link-report fixes (remaining rows are robot blocks or generic pages). Local calendar is below the 8-12 target.
+- **Photo idea:** Holiday Lights at Memorial Park; Arbor Day at the Arboretum.
+
 ## 2026-12-18 · Friday weekend check
 
 - Friday weekend check: confirmed 5, updated 1 (Santa photos hours Dec 19-24), removed 0. No cancellations, sold-out or rain-plan notices found on organizer pages. Couldn't find a current Sat/Sun forecast (search only returned an old Dec 13 outlook: ~30% showers Saturday); Zoo Lights is rain or shine. Not confirmed: Bunny Hive Houston classes (page shows no schedule). Memorial Park lights page lists no hours or cost.

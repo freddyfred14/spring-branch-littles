@@ -10,7 +10,7 @@
     "area": "local",
     "expires": null,
     "lastVerified": "2026-10-24",
-    "featured": false,
+    "featured": true,
     "moreLinks": [
       {
         "label": "See the renderings at ABC13",
@@ -24,7 +24,10 @@
     "image": "/img/news/greenside-rendering.jpg",
     "imageAlt": "Rendering of Greenside's garden: kids playing in and around two wooden A-frame playhouses among flowering trees, while parents sit on long benches nearby.",
     "imageCredit": "Rendering courtesy of MetroNational & Radom Capital / Michael Hsu Office of Architecture",
-    "story": null
+    "story": [
+      "A new family-friendly hangout built around a one-acre lawn is coming to 1085 Gessner at Memorial City, with a children's play area in the plans.",
+      "Michelin-recognized Pizzana is among the restaurants opening there this fall."
+    ]
   },
   {
     "id": "2026-10-24-memorial-groves-playground",
@@ -37,10 +40,21 @@
     "area": "local",
     "expires": null,
     "lastVerified": "2026-10-24",
-    "featured": true,
-    "story": [
-      "Memorial Park's new Camp Logan Playground is under construction as part of the 100-acre Memorial Groves project. Kids will climb giant helmets, army crates and a huge loaf of bread, a nod to the park's WWI history.",
-      "A visitor center, restrooms and trails are coming too. Completion is targeted for late 2027."
-    ]
+    "featured": false,
+    "story": null
+  },
+  {
+    "id": "2026-12-20-hcpl-sbm-holiday-storytime-break",
+    "date": "2026-12-20",
+    "category": "libraries",
+    "title": "Spring Branch Memorial library storytimes pause until January",
+    "summary": "The branch's calendar shows no Baby Bouncer or Tiny Tykes sessions over the holidays. Baby Bouncer returns Wednesday, Jan 6, and Tiny Tykes returns Thursday, Jan 7, both at 10:15 and 11:15 am.",
+    "url": "https://hcpl.bibliocommons.com/v2/events?locations=SM",
+    "source": "Harris County Public Library",
+    "area": "local",
+    "expires": "2027-01-08",
+    "featured": false,
+    "story": null,
+    "lastVerified": "2026-12-20"
   }
 ]

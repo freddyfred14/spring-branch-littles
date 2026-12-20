@@ -14,13 +14,13 @@
     ],
     "free": true,
     "indoor": true,
-    "description": "Bouncy songs, rhymes and playtime for crawlers and babies taking their first steps. Two sessions, 10:15 and 11:15.",
+    "description": "**No sessions Dec 23 and 30**; back Jan 6. Bouncy songs, rhymes and playtime for crawlers and babies taking their first steps. Two sessions, 10:15 and 11:15.",
     "registration": null,
     "url": "https://hcpl.bibliocommons.com/v2/events?q=Baby%20Bouncer",
     "sources": [
       "https://hcpl.net/locations/sm/"
     ],
-    "lastVerified": "2026-12-13",
+    "lastVerified": "2026-12-20",
     "imagePrompt": "Grown-ups bouncing smiling babies (6–15 months) on their knees during a song circle on a soft carpet in a library children's room. Colorful scarves and soft toys on the floor. Diverse families, bright and joyful.",
     "image": "/img/events/sbm-baby-bouncers-mxo0b1hw.jpg",
     "imageAlt": "Illustration: Grown-ups bouncing smiling babies (6–15 months) on their knees during a song circle on a soft carpet in a library children's room",
@@ -33,9 +33,9 @@
     "days": [
       "Wed"
     ],
-    "from": "2026-11-04",
-    "until": "2026-11-18",
-    "frequency": "Wednesdays, Nov 4, 11 and 18",
+    "from": "2027-01-13",
+    "until": "2027-05-19",
+    "frequency": "Select Wednesdays: Jan 13, 20 and 27, Mar 17, 24 and 31, May 5, 12 and 19",
     "startTime": "10:00",
     "endTime": "11:00",
     "ages": [
@@ -44,13 +44,13 @@
     "free": false,
     "cost": "$10 members / $15 nonmembers per child and caregiver",
     "indoor": false,
-    "description": "**Registration is full** for 2026 classes; check for a waitlist. Messy outdoor play with sand, mud, sticks and leaves for ages 0–18 months with a caregiver. Bring a change of clothes.",
-    "registration": "Pre-registration required; this fall's classes are sold out.",
+    "description": "Messy outdoor play with sand, mud, sticks and leaves for ages 0–18 months with a caregiver (no older siblings). Rain or shine; bring a change of clothes. Spring 2027 registration opened Dec 8; check the page for space.",
+    "registration": "Pre-registration required; space is limited.",
     "url": "https://houstonarboretum.org/event/hatchlings/2026-11-04/",
     "sources": [
       "https://houstonarboretum.org/events/"
     ],
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-12-20",
     "imagePrompt": "Babies (6–15 months) with caregivers sitting on a grassy nature-play area, patting sand, leaves and sticks in shallow bins, dappled shade, a spare change of clothes on a blanket. Calm, joyful and messy.",
     "image": "/img/events/arboretum-hatchlings-mxo0benr.jpg",
     "imageAlt": "Illustration: Babies (6–15 months) with caregivers sitting on a grassy nature-play area, patting sand, leaves and sticks in shallow bins, dappled shade, a spare change of clothes on a blanket",
@@ -70,13 +70,13 @@
     ],
     "free": true,
     "indoor": true,
-    "description": "Interactive storytime for new walkers and their grown-ups: stories, songs and finger plays. Two sessions, 10:15 and 11:15. Some weeks it's outside in the Reading Garden.",
+    "description": "**No storytime Dec 24 and 31**; back Jan 7. Interactive storytime for new walkers and their grown-ups: stories, songs and finger plays. Two sessions, 10:15 and 11:15. Some weeks it's outside in the Reading Garden.",
     "registration": null,
     "url": "https://hcpl.bibliocommons.com/v2/events?q=Tiny%20Tykes",
     "sources": [
       "https://hcpl.bibliocommons.com/events/6a024547c7d3cd5800588782"
     ],
-    "lastVerified": "2026-12-16",
+    "lastVerified": "2026-12-20",
     "imagePrompt": "Parents sitting on a library carpet with new walkers (about 12–24 months) on their laps, doing finger plays and singing along with a librarian holding a big picture book. Soft daylight, cozy children's library corner. Diverse families.",
     "image": "/img/events/sbm-tiny-tykes-mxo0bsjy.jpg",
     "imageAlt": "Illustration: Parents sitting on a library carpet with new walkers (about 12–24 months) on their laps, doing finger plays and singing along with a librarian holding a big picture book",
@@ -160,7 +160,7 @@
     "sources": [
       "https://houstonarboretum.org/event/tyke-hikes/2026-11-02/1/"
     ],
-    "lastVerified": "2026-12-13",
+    "lastVerified": "2026-12-20",
     "frequency": "Select Mondays: Dec 14 and 21, Jan 11, 18 and 25, Feb 1, 8 and 22, Mar 1 and 15",
     "imagePrompt": "Toddlers and preschoolers in sneakers crouch at the edge of a small woodland pond with their grown-ups, pointing at a turtle and dragonflies, a guide with a magnifying glass beside them. Shady forest trail, dappled light.",
     "image": "/img/events/arboretum-tyke-hikes-mxo0cvsi.jpg",
@@ -202,5 +202,30 @@
     "image": "/img/events/bunny-hive-houston-classes-mxo0d7nz.jpg",
     "imageAlt": "Illustration: A cozy, sunny bungalow playroom with soft neutral decor where toddlers and their grown-ups do a sensory play class: bins of colorful rice, scarves and wooden toys on a rug",
     "imageCredit": "AI illustration"
+  },
+  {
+    "id": "ring-baby-storytime",
+    "title": "Storytime & Songs: Bond with Your Baby",
+    "placeId": "ring-library",
+    "days": [
+      "Mon"
+    ],
+    "frequency": "Mondays, Dec 21 and 28 listed (check the calendar for more)",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "ages": [
+      "baby"
+    ],
+    "free": true,
+    "indoor": true,
+    "description": "Stories, rhymes, movement and songs for babies 0–18 months. Registration is required and seats are limited to 20.",
+    "registration": "Register on the library calendar.",
+    "url": "https://calendar.houstonlibrary.org/event/17546304",
+    "sources": [
+      "https://calendar.houstonlibrary.org/event/17546304"
+    ],
+    "lastVerified": "2026-12-20",
+    "area": "local",
+    "imagePrompt": "Parents hold babies on a soft library carpet during a song circle with a librarian, one baby reaching for a colorful scarf. Bright, cozy room."
   }
 ]
