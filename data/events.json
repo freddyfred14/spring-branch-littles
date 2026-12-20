@@ -239,7 +239,10 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-20",
-    "imagePrompt": "A parent and two young children kneel beside a newly planted sapling on a wooded nature-center lawn, the kids patting soil with small hands while others make tree-ring crafts at a nearby table."
+    "imagePrompt": "A parent and two young children kneel beside a newly planted sapling on a wooded nature-center lawn, the kids patting soil with small hands while others make tree-ring crafts at a nearby table.",
+    "image": "/img/events/2027-01-23-arboretum-arbor-day-mxw3yfs6.jpg",
+    "imageAlt": "Illustration: A parent and two young children kneel beside a newly planted sapling on a wooded nature-center lawn, the kids patting soil with small hands while others make tree-ring crafts at a nearby table",
+    "imageCredit": "AI illustration"
   },
   {
     "id": "2027-01-30-arboretum-family-owl-prowl",
@@ -264,7 +267,10 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-20",
-    "imagePrompt": "A parent and two school-age kids with flashlights walk a dusky wooded trail behind a naturalist, a child pointing up at the trees while a live owl on a handler's glove is visible nearby."
+    "imagePrompt": "A parent and two school-age kids with flashlights walk a dusky wooded trail behind a naturalist, a child pointing up at the trees while a live owl on a handler's glove is visible nearby.",
+    "image": "/img/events/2027-01-30-arboretum-family-owl-prowl-mxw3yrod.jpg",
+    "imageAlt": "Illustration: A parent and two school-age kids with flashlights walk a dusky wooded trail behind a naturalist, a child pointing up at the trees while a live owl on a handler's glove is visible nearby",
+    "imageCredit": "AI illustration"
   },
   {
     "id": "2027-01-31-arboretum-scavenger-hunt",
@@ -291,6 +297,9 @@
     "featured": false,
     "area": "local",
     "lastVerified": "2026-12-20",
-    "imagePrompt": "Two elementary-age kids and a parent on a woodland trail, one child holding a clipboard scavenger sheet and the other peering through a magnifying glass at a bare branch."
+    "imagePrompt": "Two elementary-age kids and a parent on a woodland trail, one child holding a clipboard scavenger sheet and the other peering through a magnifying glass at a bare branch.",
+    "image": "/img/events/2027-01-31-arboretum-scavenger-hunt-mxw3z52f.jpg",
+    "imageAlt": "Illustration: Two elementary-age kids and a parent on a woodland trail, one child holding a clipboard scavenger sheet and the other peering through a magnifying glass at a bare branch",
+    "imageCredit": "AI illustration"
   }
 ]
