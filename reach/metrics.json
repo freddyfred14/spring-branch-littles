@@ -390,5 +390,26 @@
     "issuesSent": 9,
     "upcomingEvents": 6,
     "guides": 5
+  },
+  {
+    "date": "2026-12-22",
+    "newsletterSubscribers": 120,
+    "newSubscribers7d": 0,
+    "newBySource7d": {},
+    "lastIssue": {
+      "subject": "5 magical holiday outings: A Christmas Light Bike Ride, The Nutcracker and more",
+      "sent": "2026-12-15T01:21:35.416274Z",
+      "recipients": 120,
+      "openRate": 66.7,
+      "clickRate": 5.8,
+      "unsubscribes": 0
+    },
+    "instagramFollowers": null,
+    "visits7d": null,
+    "topPages": null,
+    "topReferrers": null,
+    "issuesSent": 10,
+    "upcomingEvents": 6,
+    "guides": 5
   }
 ]
