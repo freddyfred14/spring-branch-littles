@@ -2,6 +2,12 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-23 · Wednesday run
+
+- **Removed:** Hot Cocoa & a Movie and the Heights Holiday Lights bike ride (both Dec 18, over).
+- **Confirmed today:** HCPL Spring Branch Memorial calendar (Baby Bouncer Jan 6 at 10:15 and 11:15 am, Tiny Tykes Jan 7 at 10:15 and 11:15 am; everything else is tween, teen or adult, so nothing to add). Memorial City holidays page lists no new Santa dates beyond what's already listed.
+- **Couldn't do:** Eventbrite/Partiful ZIP searches, HPL Ring and Hillendahl calendars, SBISD (blocks robots), deal/restaurant/place re-verification, new news items, link-report fixes (remaining rows are robot blocks or generic pages). Local calendar is still well below the 8-12 target.
+
 ## 2026-12-20 · Sunday run
 
 - **Added:** Arbor Day Celebration (Jan 23), Family Owl Prowl (Jan 30, $22 child / $37 members / $52 nonmembers, ages 5+) and Winter Wildlife scavenger hunt (Jan 31), all from houstonarboretum.org pages. Weekly: Ring baby storytime (Mondays, HPL event page). Updated Hatchlings to the spring 2027 dates (registration availability not confirmed), and noted Baby Bouncer and Tiny Tykes have no sessions until Jan 6 and 7. News: library holiday break item; Greenside is story of the week (Camp Logan was last week's).

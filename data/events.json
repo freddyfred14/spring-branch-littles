@@ -23,35 +23,6 @@
     "area": "local"
   },
   {
-    "id": "2026-12-18-sbm-library-hot-cocoa-movie",
-    "kind": "event",
-    "title": "Hot Cocoa & a Movie",
-    "date": "2026-12-18",
-    "endDate": null,
-    "startTime": "16:00",
-    "endTime": "17:45",
-    "placeId": "spring-branch-memorial-library",
-    "location": null,
-    "ages": [
-      "preschool",
-      "elementary"
-    ],
-    "free": true,
-    "cost": null,
-    "indoor": true,
-    "description": "Cozy up with hot cocoa and a holiday movie at the library. Festive gear is encouraged, pajamas included. The listing is tagged family, kids and tweens and doesn't name the movie.",
-    "registration": null,
-    "url": "https://hcpl.bibliocommons.com/v2/events/6aee4c0c938566ae4f57c07e",
-    "status": "confirmed",
-    "featured": false,
-    "area": "local",
-    "lastVerified": "2026-12-18",
-    "imagePrompt": "Kids in festive pajamas and Santa hats sit on beanbags in a library meeting room, holding mugs of cocoa and watching a movie on a screen. Warm lights, a small decorated tree.",
-    "image": "/img/events/2026-12-18-sbm-library-hot-cocoa-movie-mxo096iv.jpg",
-    "imageAlt": "Illustration: Kids in festive pajamas and Santa hats sit on beanbags in a library meeting room, holding mugs of cocoa and watching a movie on a screen",
-    "imageCredit": "AI illustration"
-  },
-  {
     "kind": "event",
     "endDate": "2026-12-24",
     "endTime": null,
@@ -111,39 +82,6 @@
     "imagePrompt": "A Hispanic family, parents with a toddler on dad's shoulders and a school-age son, strolling along a park path at night past strings of holiday lights and a glowing tree, the kids looking up at the lights.",
     "image": "/img/events/2026-12-05-memorial-park-holiday-lights-mxo09qxq.jpg",
     "imageAlt": "Illustration: A Hispanic family, parents with a toddler on dad's shoulders and a school-age son, strolling along a park path at night past strings of holiday lights and a glowing tree, the kids looking up at the lights",
-    "imageCredit": "AI illustration"
-  },
-  {
-    "kind": "event",
-    "endDate": null,
-    "startTime": "17:00",
-    "endTime": null,
-    "placeId": null,
-    "location": "Norhill Esplanade, 1099 Bayland Ave, Houston Heights",
-    "free": true,
-    "cost": null,
-    "indoor": false,
-    "registration": "Free; registering online is encouraged, and the first 50 riders to register get free bike lights.",
-    "status": "confirmed",
-    "featured": true,
-    "area": "houston",
-    "lastVerified": "2026-12-18",
-    "id": "2026-12-18-heights-holiday-lights-bike-ride",
-    "title": "Heights Holiday Lights Family Bike Ride",
-    "date": "2026-12-18",
-    "ages": [
-      "toddler",
-      "preschool",
-      "elementary"
-    ],
-    "description": "BikeHouston's 4th annual family ride past the Heights holiday lights: festivities with hot chocolate and cookies at 5 pm, then a slow, family-paced ride of about 20 minutes at 6 pm. Free and all ages; little ones can ride in a bike seat or trailer.",
-    "url": "https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/",
-    "sources": [
-      "https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/"
-    ],
-    "imagePrompt": "An Asian family on a relaxed evening bike ride down a Houston Heights street lined with bungalows glowing with holiday lights: a parent towing a toddler in a bike trailer, a 7-year-old pedaling with twinkle lights on the handlebars, everyone in helmets, other riders in the distance.",
-    "image": "/img/events/2026-12-18-heights-holiday-lights-bike-ride-mxo0a20x.jpg",
-    "imageAlt": "Illustration: An Asian family on a relaxed evening bike ride down a Houston Heights street lined with bungalows glowing with holiday lights: a parent towing a toddler in a bike trailer, a 7-year-old pedaling with twinkle lights on the handlebars, everyone in helmets, other riders in the distance",
     "imageCredit": "AI illustration"
   },
   {
