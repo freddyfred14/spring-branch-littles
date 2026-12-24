@@ -1,6 +1,6 @@
 # Newsletter stats
 
-Pulled 2026-12-22 19:24 UTC. Confirmed subscribers: **120** (plus 2 who haven't confirmed).
+Pulled 2026-12-24 18:50 UTC. Confirmed subscribers: **120** (plus 2 who haven't confirmed).
 
 | Sent | Subject | Delivered | Opens | Open rate | Clicks | Click rate | Unsubscribes |
 |---|---|---|---|---|---|---|---|
