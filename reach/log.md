@@ -2,6 +2,13 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-25 · Friday pulse (ran 1:15 pm CST, Christmas Day) · focus: Sunday night, the last week of break
+- Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty), so no `fb-winterbreak-2`, `text-january` or `ig-story-storytime-jan` signups yet. The Dec 14 issue holds at **66.7% opens, 5.8% clicks, 0 unsubs**. The Dec 21 issue's stats still aren't collected (lastIssue unchanged). Visits, conversion and IG followers still null. 5 upcoming events, 5 guides. Owner logged nothing.
+- **Accuracy fix (urgent, so done on a Friday):** the winter-break guide still promoted Santa at Memorial City (ended Dec 24) in its description, intro and items, and it's the link in this weekend's posts. Removed the Santa item, rewrote the description (157 chars) and intro paragraph 2, updated the Zoo Lights tip and intro (no "closed Dec 24"). Updated Dec 25.
+- Spotted: today's newsletter draft now leads with Memorial Park's lights (the Santa request was fixed). Still left: the stale SBISD "We'll round up…" line, Baby Bouncers and Tiny Tykes listed in "Every week" with no pause note (both return Jan 6/7), and only one top pick. Re-requested.
+- Plan + kit: `plans/2026-12-25.md`, `kits/2026-12-25.md`. **No to-dos.** Optional: §1 last-week-of-break post Sun Dec 27, 7–9 pm (`fb-winterbreak-2`, de-Santa'd), §2 weekend Story with the NYE blog post (`ig-story-weekend-dec26`), §3 text (`text-january`). The January-time question is repeated.
+- `npm run check`: passes (24 warnings, all stale or never-verified listings and deals for the research agent).
+
 ## 2026-12-22 · Tuesday full run (ran 2 pm CST) · focus: Christmas week is quiet; get January ready
 - Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty), so no `fb-winterbreak-1`, `text-winterbreak`, `ig-story-dec18` or `ig-story-weekend-dec19` signups. **Day-60 base target (118) held.** The Dec 14 issue finished at **66.7% opens, 5.8% clicks, 0 unsubs**. The Dec 21 issue went out (counter 9 → 10), but its stats aren't collected yet. Visits, conversion and IG followers still null. 6 upcoming events, 5 guides. Owner logged nothing (no reply in nine weeks).
 - Scored: **winter-break push closed (not run)**, which is expected in no-owner mode. E14: still 0 Google signups (bar 1+ by Jan 23). **E16 re-dated** to "3+ within 4 issues of launch". The Dec 21 issue again had no guide line (third issue in a row). It also led with Santa (fifth time) and reran the Oct 24 Greenside story. **E12 moved up** to an optional Sun Jan 3 post.

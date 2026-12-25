@@ -2,15 +2,14 @@
   {
     "id": "winter-break-kids-spring-branch-memorial-2026",
     "title": "Winter break with kids in Spring Branch & Memorial (2026)",
-    "description": "Things to do with little kids for the rest of SBISD's winter break (to Jan 4): Zoo Lights, Memorial Park's free lights, Santa to Dec 24 and free indoor play.",
+    "description": "Things to do with little kids in the last week of SBISD's winter break (to Jan 4): Zoo Lights, Memorial Park's free lights, a baby storytime and indoor play.",
     "intro": [
       "Spring Branch ISD is out through Monday Jan 4, and with babies and toddlers at home too, that's a lot of days to fill. The trick is a loose rhythm: one outing in the morning, something easy at home in the afternoon, and a few anchors planned ahead.",
-      "Christmas week: Santa is at Memorial City Mall through Thursday Dec 24 (8 am–9 pm Dec 22–23, 8 am–5 pm on Christmas Eve; reserve a photo slot online). Library storytimes mostly pause: Spring Branch Memorial's Baby Bouncers and Tiny Tykes are off until Jan 6 and 7, but Ring Library lists its Monday baby storytime on Dec 28 (ages 0–18 months, register ahead).",
-      "For evenings, the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly through Jan 3 with timed tickets (closed Christmas Eve). Between the holidays, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before."
+      "The last week of the break is the quietest. Library storytimes mostly pause: Spring Branch Memorial's Baby Bouncers and Tiny Tykes are off until Jan 6 and 7, but Ring Library lists its Monday baby storytime on Dec 28 (ages 0–18 months, register ahead).",
+      "For evenings, the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly through Jan 3 with timed tickets (last entry 9:30 pm). Between the holidays, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before."
     ],
     "items": [
       "event:2026-sbisd-winter-break",
-      "event:2026-11-06-memorial-city-photos-with-santa",
       "event:2026-12-05-memorial-park-holiday-lights",
       "event:2026-zoo-lights",
       "place:frolics-castle",
@@ -33,11 +32,11 @@
       "Spring Branch Memorial has no Baby Bouncers or Tiny Tykes until Jan 6 and 7, and libraries usually close or shorten hours around Christmas and New Year's. Check the branch calendar before you go.",
       "Save the indoor spots for cold or rainy days, and go right at opening: on the first wet morning of the break, everyone has the same idea.",
       "Frolic's Castle requires socks, and it gets busier once school is out. Weekday mornings are still the quietest.",
-      "Zoo Lights sells timed tickets online and is closed Dec 24. With little ones, book the earliest entry (it opens at 5:30 pm) and bring a stroller for the walk back.",
+      "Zoo Lights sells timed tickets online and runs nightly through Jan 3. With little ones, book the earliest entry (it opens at 5:30 pm) and bring a stroller for the walk back.",
       "The Memorial Park lights listing doesn't give nightly hours. Go early in the evening with little ones, bundle up, and check the park's site first.",
       "Kids-eat-free nights can change over the holidays. Call the restaurant before you go."
     ],
-    "updated": "2026-12-22",
+    "updated": "2026-12-25",
     "expires": "2027-01-05"
   },
   {
