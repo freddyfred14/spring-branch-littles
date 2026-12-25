@@ -2,6 +2,8 @@
 
 Newest first. The research agent adds an entry each run.
 
+- 2026-12-25 Friday weekend check: confirmed 2 (Zoo Lights open Dec 25-27, rain or shine; Memorial Park lights run through Jan 4), updated 0, removed 0. Couldn't confirm: Bunny Hive (no holiday notice), SBISD winter break (site blocks robots), weather forecast for Dec 26-27 (none found).
+
 ## 2026-12-23 · Wednesday run
 
 - **Removed:** Hot Cocoa & a Movie and the Heights Holiday Lights bike ride (both Dec 18, over).
