@@ -1,4 +1,4 @@
-# Link check: 9 of 50 need a look
+# Link check: 9 of 53 need a look
 
 | Verdict | Kind | Listing | Status | Page title | Mentions listing | Link (→ redirect) |
 |---|---|---|---|---|---|---|
@@ -11,17 +11,19 @@
 | BROKEN (403) | deals | Free kids' meal | 403 |  | 0% | https://www.theunionkitchen.com/ |
 | WRONG PAGE? (doesn't mention it) | deals | Free kids' meal | 200 | blackeyedpea.com | 0% | https://www.blackeyedpea.com/ |
 | WRONG PAGE? (doesn't mention it) | news | Greenside, a family-friendly spot with a kids' play structure, is coming to Memorial City | 200 | Client Challenge | 0% | https://www.houstonchronicle.com/business/real-estate/article/retail-mixed-use-new-development-houston-21118226.php |
-| OK | events | Hot Cocoa & a Movie | 200 | Hot Cocoa & a Movie / Harris County Public Library / BiblioCommons | 100% | https://hcpl.bibliocommons.com/v2/events/6aee4c0c938566ae4f57c07e |
 | OK | events | Photos with Santa at Memorial City | 200 | 2026 Holiday | 100% | https://www.memorialcity.com/holidays |
 | OK | events | Holiday Lights at Memorial Park | 200 | Holiday Lights at Memorial Park - Memorial Park Conservancy | 100% | https://www.memorialparkconservancy.org/event/holiday-lights-at-memorial-park/ |
-| OK | events | Heights Holiday Lights Family Bike Ride | 200 | Heights Holiday Lights Family Bike Ride - All up to date 2026 Texas bicycle rides in one l | 100% | https://wheelbrothers.com/heights-holiday-lights-family-bike-ride/ |
 | OK | events | The Nutcracker! at the Children's Museum | 200 | The Nutcracker! / Children&#x27;s Museum Houston | 100% | https://www.cmhouston.org/events/nutcracker |
 | OK | events | Zoo Lights at the Houston Zoo | 200 | Zoo Lights 2026 at Houston Zoo / Houston Holiday Lights | 100% | https://www.houstonzoo.org/events/zoolights/ |
+| OK | events | Arbor Day Celebration at the Arboretum | 200 | Arbor Day Celebration - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/arbor-day-celebration/ |
+| OK | events | Family Owl Prowl at the Arboretum | 200 | Family Owl Prowl - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/family-owl-prowl/ |
+| OK | events | Winter Wildlife scavenger hunt at the Arboretum | 200 | Discover Nature Together Scavenger Hunts - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/discover-nature-together-scavenger-hunts/2027-01-31/ |
 | OK | recurring | Hatchlings outdoor play for babies | 200 | Hatchlings - Houston Arboretum & Nature Center | 100% | https://houstonarboretum.org/event/hatchlings/2026-11-04/ |
 | OK | recurring | Tiny Tykes storytime | 200 | Events / Harris County Public Library / BiblioCommons | 67% | https://hcpl.bibliocommons.com/v2/events?q=Tiny%20Tykes |
 | OK | recurring | Stories & Crafts in the Cabin | 200 | Programs/ Edith Moore / Birds Houston | 100% | https://birdshouston.org/conservation/sanctuaries/edith-moore/programs.html |
 | OK | recurring | Tyke Hike at Arrowwood Pond | 200 | Tyke Hikes - Houston Arboretum & Nature Center | 50% | https://houstonarboretum.org/series/tyke-hikes/ |
 | OK | recurring | Grownup & me classes at The Bunny Hive | 200 | Houston | 100% | https://www.thebunnyhive.com/houston |
+| OK | recurring | Storytime & Songs: Bond with Your Baby | 200 | Storytime & Songs: Bond with Your Baby - Houston Public Library - Visit us | 100% | https://calendar.houstonlibrary.org/event/17546304 |
 | OK | places | Spring Branch Memorial Library | 200 | Spring Branch Memorial Branch Library / Harris County Public Library | 100% | https://hcpl.net/locations/sm/ |
 | OK (redirects) | places | Ring Neighborhood Library | 200 | Houston Public Library - Home - Visit Us at Houston Public Library | 67% | https://houstonlibrary.org/ → https://houstonlibrary.org/home |
 | OK (redirects) | places | Haden Park | 200 | Park Sites G - N / City of Houston eGovernment Center | 100% | https://www.houstontx.gov/parks/parksitesG-N.html → https://www.houstontx.gov/parks/parksitesg-n |
@@ -52,3 +54,4 @@
 | OK (redirects) | deals | Kids eat free | 200 | Home - Dish Society | 100% | https://www.dishsociety.com/ → https://dishsociety.com/ |
 | OK | deals | 50% off kids' meals | 200 | Family Friendly Burger Restaurant / Red Robin | 100% | https://www.redrobin.com/ |
 | OK | news | Memorial Park's new Camp Logan Playground is under construction | 200 | Memorial Park previews new playground and visitor's center coming in 2027 - CultureMap Hou | 100% | https://houston.culturemap.com/news/city-life/memorial-groves-visitor-center-playground/ |
+| OK | news | Spring Branch Memorial library storytimes pause until January | 200 | Events / Harris County Public Library / BiblioCommons | 75% | https://hcpl.bibliocommons.com/v2/events?locations=SM |
