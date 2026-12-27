@@ -202,7 +202,10 @@
     "featured": true,
     "area": "local",
     "lastVerified": "2026-12-27",
-    "imagePrompt": "A parent and two young children dance on a sunny outdoor plaza as bubbles float around them, a face painter and a balloon artist working nearby, a small band playing in the background."
+    "imagePrompt": "A parent and two young children dance on a sunny outdoor plaza as bubbles float around them, a face painter and a balloon artist working nearby, a small band playing in the background.",
+    "image": "/img/events/2026-12-31-citycentre-noon-years-eve-my65pzs0.jpg",
+    "imageAlt": "Illustration: A parent and two young children dance on a sunny outdoor plaza as bubbles float around them, a face painter and a balloon artist working nearby, a small band playing in the background",
+    "imageCredit": "AI illustration"
   },
   {
     "id": "2026-12-31-cmh-new-years-noon",
@@ -230,6 +233,9 @@
     "featured": false,
     "area": "houston",
     "lastVerified": "2026-12-27",
-    "imagePrompt": "Young children in paper party hats and sparkly glasses dance and wave noisemakers in a bright museum courtyard as confetti falls, a parent holding a toddler nearby."
+    "imagePrompt": "Young children in paper party hats and sparkly glasses dance and wave noisemakers in a bright museum courtyard as confetti falls, a parent holding a toddler nearby.",
+    "image": "/img/events/2026-12-31-cmh-new-years-noon-my65qcze.jpg",
+    "imageAlt": "Illustration: Young children in paper party hats and sparkly glasses dance and wave noisemakers in a bright museum courtyard as confetti falls, a parent holding a toddler nearby",
+    "imageCredit": "AI illustration"
   }
 ]
