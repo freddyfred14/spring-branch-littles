@@ -2,6 +2,15 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-27 · Sunday run
+
+- **Removed:** Photos with Santa at Memorial City (ended Dec 24) and The Nutcracker at the Children's Museum (Dec 21).
+- **Added:** Noon Year's Eve at CityCentre (Dec 31, 11 am-2 pm, from citycentrehouston.com; price not listed, RSVP link) and New Year's Noon at the Children's Museum (Dec 31, Surrounding Houston). Updated the Winter break description and the Santa/holiday guide to match.
+- **Confirmed today:** HCPL Spring Branch Memorial calendar (Baby Bouncer Jan 6, Tiny Tykes Jan 7; nothing else kid-aged), Ring baby storytime Dec 28, Zoo Lights (through Jan 3, rain or shine, closes 9:30 pm Dec 31), Arboretum January calendar (Tyke Hikes Jan 11/18/25; Tyke Hikes en español Jan 10 not added).
+- **Newsletter:** wrote `drafts/2026-12-28.json` with only 2 local picks; nothing else local is confirmable before Jan 10. Story of the week: Camp Logan Playground (Greenside was last week's).
+- **Couldn't do:** Eventbrite/Partiful ZIP searches, Hillendahl and the rest of HPL, SBISD (blocks robots), deal/restaurant/place re-verification, new news items, link-report fixes (remaining rows are robot blocks or generic pages), Houston forecast (none found). Local calendar is far below the 8-12 target.
+- **Photo idea:** Noon Year's Eve at CityCentre.
+
 - 2026-12-25 Friday weekend check: confirmed 2 (Zoo Lights open Dec 25-27, rain or shine; Memorial Park lights run through Jan 4), updated 0, removed 0. Couldn't confirm: Bunny Hive (no holiday notice), SBISD winter break (site blocks robots), weather forecast for Dec 26-27 (none found).
 
 ## 2026-12-23 · Wednesday run
