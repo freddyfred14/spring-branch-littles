@@ -11,7 +11,10 @@
       "heading": "Top picks · Dec 28–Jan 10",
       "items": [
         {
-          "image": null,
+          "image": {
+            "src": "https://springbranchlittles.com/img/events/2026-12-31-citycentre-noon-years-eve-my65pzs0-800.jpg",
+            "alt": "Illustration: A parent and two young children dance on a sunny outdoor plaza as bubbles float around them, a face painter and a balloon artist working nearby, a small band playing in the background"
+          },
           "title": "Noon Year's Eve at CityCentre",
           "when": "Thu, Dec 31 · 11 am–2 pm",
           "where": "CityCentre",
@@ -188,5 +191,5 @@
   ],
   "buttondownId": "em_7xydmsjwxp8earaxmgb9y57kh9",
   "status": "draft",
-  "sentAt": "2026-12-27T18:03:02.132Z"
+  "sentAt": "2026-12-28T21:41:41.303Z"
 }
