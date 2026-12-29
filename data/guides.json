@@ -2,18 +2,19 @@
   {
     "id": "winter-break-kids-spring-branch-memorial-2026",
     "title": "Winter break with kids in Spring Branch & Memorial (2026)",
-    "description": "Things to do with little kids in the last week of SBISD's winter break (to Jan 4): Zoo Lights, Memorial Park's free lights, a baby storytime and indoor play.",
+    "description": "New Year's week with little kids near Spring Branch (to Jan 4): Noon Year's Eve at CityCentre, Zoo Lights, Memorial Park's free lights, indoor play.",
     "intro": [
-      "Spring Branch ISD is out through Monday Jan 4, and with babies and toddlers at home too, that's a lot of days to fill. The trick is a loose rhythm: one outing in the morning, something easy at home in the afternoon, and a few anchors planned ahead.",
-      "The last week of the break is the quietest. Library storytimes mostly pause: Spring Branch Memorial's Baby Bouncers and Tiny Tykes are off until Jan 6 and 7, but Ring Library lists its Monday baby storytime on Dec 28 (ages 0–18 months, register ahead).",
-      "For evenings, the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly through Jan 3 with timed tickets (last entry 9:30 pm). Between the holidays, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook. Library and restaurant hours change over the holidays, so check each listing the day before."
+      "Spring Branch ISD's winter break runs through Monday Jan 4, and with babies and toddlers at home too, that's a lot of days to fill. The trick is a loose rhythm: one outing in the morning, something easy at home in the afternoon, and a few anchors planned ahead.",
+      "The big one this week is New Year's Eve at noon, because little kids and midnight don't mix. CityCentre's free Noon Year's Eve on the plaza runs 11 am to 2 pm on Thu Dec 31 with a live band, face painting, balloon artists and bubbles at noon. Children's Museum Houston does its own ball drop at 11:45 am that day (museum admission), with a quieter room for ages 0–5 from 11 am to 1 pm.",
+      "For evenings, the free holiday lights on Memorial Park's Eastern Glades stay up through Jan 4, and Zoo Lights at the Houston Zoo runs nightly through Jan 3 with timed tickets (last entry 9:30 pm). Library storytimes are still paused: Spring Branch Memorial's Baby Bouncers and Tiny Tykes return Jan 6 and 7. Until then, lean on the free stuff close to home: Frolic's Castle for a cold or rainy morning, the stroller-friendly trails at Terry Hershey Park and the Arboretum on a sunny one, and a kids-eat-free dinner when nobody wants to cook."
     ],
     "items": [
       "event:2026-sbisd-winter-break",
+      "event:2026-12-31-citycentre-noon-years-eve",
+      "event:2026-12-31-cmh-new-years-noon",
       "event:2026-12-05-memorial-park-holiday-lights",
       "event:2026-zoo-lights",
       "place:frolics-castle",
-      "weekly:ring-baby-storytime",
       "place:christ-the-king-play",
       "place:spring-branch-memorial-library",
       "place:ring-library",
@@ -29,6 +30,7 @@
     ],
     "tips": [
       "Plan one outing a day and keep it before nap time. Two weeks is long; nobody needs to do everything.",
+      "For Noon Year's Eve at CityCentre, bring chairs and plan to buy lunch there (outside food isn't allowed). It's outdoors and weather permitting, so check the morning of.",
       "Spring Branch Memorial has no Baby Bouncers or Tiny Tykes until Jan 6 and 7, and libraries usually close or shorten hours around Christmas and New Year's. Check the branch calendar before you go.",
       "Save the indoor spots for cold or rainy days, and go right at opening: on the first wet morning of the break, everyone has the same idea.",
       "Frolic's Castle requires socks, and it gets busier once school is out. Weekday mornings are still the quietest.",
@@ -36,7 +38,7 @@
       "The Memorial Park lights listing doesn't give nightly hours. Go early in the evening with little ones, bundle up, and check the park's site first.",
       "Kids-eat-free nights can change over the holidays. Call the restaurant before you go."
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "expires": "2027-01-05"
   },
   {

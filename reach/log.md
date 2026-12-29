@@ -2,6 +2,18 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2026-12-29 · Tuesday full run (ran 2:45 pm CST) · focus: the first week back (storytimes return Jan 6–7)
+- Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty), so no `fb-winterbreak-2`, `text-january` or `ig-story-weekend-dec26` signups. Day-60 base (118) held. `lastIssue` is still the Dec 14 issue (66.7% opens, 5.8% clicks, 0 unsubs) even though the Dec 21 and Dec 28 issues went out (counter 10 → 11); asked for the collector to be fixed. Visits, conversion and IG followers still null. 7 upcoming events, 5 guides. Owner logged nothing.
+- Scored: **winter-break week two closed (not run)**. E14: still 0 Google signups (bar 1+ by Jan 23). E16: the Dec 28 issue fixed the lead (Noon Year's Eve; no Santa, no stale SBISD line, no old news) but still had no guide link (4 in a row). E12 set for Sun Jan 3, scored Jan 12.
+- Guide: **improved `winter-break-kids-spring-branch-memorial-2026`** for New Year's week: added CityCentre's Noon Year's Eve and the Children's Museum New Year's Noon (both Dec 31, new in the listings), removed the past Ring baby storytime item, rewrote the intro, added a CityCentre tip, new description (148 chars), updated Dec 29.
+- Blog ideas +3 (screen-time reset after break, Dec 31–Jan 3; SBISD pre-K/kindergarten registration, Jan 10–16; MLK Day kindness talk, Jan 12–15), and moved the unused freeze-prep and winter-nature ideas up to second and third so they post on time.
+- Targets: no new entries (53, past the 50 goal); no owner or partner contact to record.
+- Strategy: day-64 history line (day-90 base of 125 marked at risk, not changed) and calendar rows; 1,196 words.
+- Playbook v0.11: week 10 at 0; pitfall about the SBISD listing contradicting its own dates; New Year's noon countdowns as the break's best hook; the Christmas–New Year's week is for pre-loading January.
+- Plan + kit: `plans/2026-12-29.md`, `kits/2026-12-29.md`. **No to-dos.** Optional: §1 E12 storytime post Sun Jan 3, 7–9 pm (`fb-storytime-1`), §2 Noon Year's Eve Story Dec 30–31 (`ig-story-noon-nye`), §3 text (`text-january`), §4 storytime Story Jan 2–3 (`ig-story-storytime-jan`), §5 newsletter lines. January question repeated.
+- Requests: Jan 3/4 newsletter storytime guide line plus a fixed guide slot (E16); metrics `lastIssue` stuck on Dec 14; `/thanks/` share prompt (E15); research: SBISD first day back (listing says "back Jan 4" but ends Jan 4), Ring baby storytime January dates, Ring toddler storytime (last checked Oct 25), January and MLK Day events.
+- `npm run check`: passes (24 warnings, all stale or never-verified listings and deals for the research agent).
+
 ## 2026-12-25 · Friday pulse (ran 1:15 pm CST, Christmas Day) · focus: Sunday night, the last week of break
 - Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty), so no `fb-winterbreak-2`, `text-january` or `ig-story-storytime-jan` signups yet. The Dec 14 issue holds at **66.7% opens, 5.8% clicks, 0 unsubs**. The Dec 21 issue's stats still aren't collected (lastIssue unchanged). Visits, conversion and IG followers still null. 5 upcoming events, 5 guides. Owner logged nothing.
 - **Accuracy fix (urgent, so done on a Friday):** the winter-break guide still promoted Santa at Memorial City (ended Dec 24) in its description, intro and items, and it's the link in this weekend's posts. Removed the Santa item, rewrote the description (157 chars) and intro paragraph 2, updated the Zoo Lights tip and intro (no "closed Dec 24"). Updated Dec 25.
