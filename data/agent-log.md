@@ -2,6 +2,12 @@
 
 Newest first. The research agent adds an entry each run.
 
+## 2026-12-30 · Wednesday run
+
+- **Confirmed today:** CityCentre Noon Year's Eve (Dec 31, 11 am-2 pm, weather permitting; page says Thursday in one place and Wednesday in another, but Dec 31, 2026 is a Thursday), Children's Museum New Year's Noon (Dec 31), Zoo Lights (through Jan 3; closes 9:30 pm Dec 31), Memorial Park lights (through Jan 4), HCPL Spring Branch Memorial calendar (still only Baby Bouncer Jan 6 and Tiny Tykes Jan 7). No cancellations found, nothing removed (nothing ended more than 2 days ago).
+- **Added:** nothing. A January search found no 2027 local kids' events on organizer pages yet.
+- **Couldn't do:** Eventbrite/Partiful ZIP searches, HPL Ring and Hillendahl calendars, SBISD (blocks robots), deal/restaurant/place re-verification, news updates, link-report fixes (remaining rows are robot blocks or generic pages). Local calendar is far below the 8-12 target.
+
 ## 2026-12-27 · Sunday run
 
 - **Removed:** Photos with Santa at Memorial City (ended Dec 24) and The Nutcracker at the Children's Museum (Dec 21).
