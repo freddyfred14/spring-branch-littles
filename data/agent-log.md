@@ -2,6 +2,8 @@
 
 Newest first. The research agent adds an entry each run.
 
+- 2027-01-01 Friday weekend check: confirmed 2 (Zoo Lights through Jan 3, 5:30-10:30 pm, rain or shine; Memorial Park lights through Jan 4), updated 0, removed 0. Couldn't confirm: SBISD winter break (site blocks robots), Bunny Hive holiday hours (nothing posted), weather forecast for Jan 2-3 (none found). Nothing missing found to add.
+
 ## 2026-12-30 · Wednesday run
 
 - **Confirmed today:** CityCentre Noon Year's Eve (Dec 31, 11 am-2 pm, weather permitting; page says Thursday in one place and Wednesday in another, but Dec 31, 2026 is a Thursday), Children's Museum New Year's Noon (Dec 31), Zoo Lights (through Jan 3; closes 9:30 pm Dec 31), Memorial Park lights (through Jan 4), HCPL Spring Branch Memorial calendar (still only Baby Bouncer Jan 6 and Tiny Tykes Jan 7). No cancellations found, nothing removed (nothing ended more than 2 days ago).
