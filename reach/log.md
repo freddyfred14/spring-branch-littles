@@ -2,6 +2,14 @@
 
 Newest first. The owner can add notes here too ("posted in X group, 15 signups").
 
+## 2027-01-01 · Friday pulse (ran 2:50 pm CST, New Year's Day) · focus: Sunday night Jan 3, storytime is back
+- Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty) for the third week, so no `fb-winterbreak-2`, `text-january`, `ig-story-noon-nye` or `ig-story-storytime-jan` signups. `lastIssue` is still stuck on Dec 14 (66.7% opens, 5.8% clicks, 0 unsubs), and the issue counter is still 11. Visits, conversion and IG followers still null. 5 upcoming events, 5 guides. Owner logged nothing.
+- **Accuracy tidy (guide is still live until Jan 5):** the winter-break guide still led with the Dec 31 noon countdowns. Removed both items and the CityCentre tip, rewrote intro paragraphs 2–3 around Zoo Lights' final nights (Jan 2–3), Memorial Park lights (to Jan 4) and the storytime return (Jan 6/7, Tyke Hike Jan 11), new description (149 chars), updated Jan 1. Research agent confirmed both lights listings today.
+- Spotted in today's newsletter preview: it leads with Memorial Park lights (end Jan 4, the day after the send), the subject says "for the next two weeks", "Mark your calendar" still points to the Dec 31 countdowns, Ring baby storytime is listed with no January dates, and there's no guide line. Requested a "Storytime is back" lead plus the E16 guide line (sixth request).
+- Plan + kit: `plans/2027-01-01.md`, `kits/2027-01-01.md`. **No to-dos.** Optional: §1 E12 storytime post Sun Jan 3, 7–9 pm (`fb-storytime-1`), §2 last-weekend-of-lights Story Sat Jan 2 with the screen-time reset blog post (`ig-story-lights-jan2`), §3 text (`text-january`). January-time question repeated.
+- Day-90 base (125 by Jan 23): needs 5 in 3 weeks; at risk.
+- `npm run check`: passes (25 warnings, all stale or never-verified listings and deals for the research agent; the new one is the SBISD winter-break listing, now past 45 days since it was verified).
+
 ## 2026-12-29 · Tuesday full run (ran 2:45 pm CST) · focus: the first week back (storytimes return Jan 6–7)
 - Metrics: **120 subscribers** (flat). 7d: **0** (`newBySource7d` empty), so no `fb-winterbreak-2`, `text-january` or `ig-story-weekend-dec26` signups. Day-60 base (118) held. `lastIssue` is still the Dec 14 issue (66.7% opens, 5.8% clicks, 0 unsubs) even though the Dec 21 and Dec 28 issues went out (counter 10 → 11); asked for the collector to be fixed. Visits, conversion and IG followers still null. 7 upcoming events, 5 guides. Owner logged nothing.
 - Scored: **winter-break week two closed (not run)**. E14: still 0 Google signups (bar 1+ by Jan 23). E16: the Dec 28 issue fixed the lead (Noon Year's Eve; no Santa, no stale SBISD line, no old news) but still had no guide link (4 in a row). E12 set for Sun Jan 3, scored Jan 12.
